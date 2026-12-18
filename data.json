@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-18T10:22:07Z",
+ "syncedAt": "2026-12-18T11:22:07Z",
  "counts": {
-  "updates": 265,
+  "updates": 269,
   "photos": 106,
-  "stories": 14,
+  "stories": 17,
   "schedules": 31
  },
  "sheets": [],
@@ -1642,6 +1642,57 @@
  ],
  "updates": [
   {
+   "id": 324,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-18T10:44:44.000Z",
+   "createdAt": "2026-12-18T11:23:38.506Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4054807013338291398",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 320,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-18T10:03:42.000Z",
+   "createdAt": "2026-12-18T10:37:31.746Z",
+   "mediaType": "carousel",
+   "likes": 25341,
+   "comments": 180,
+   "title": "TWICE Instagram 貼文",
+   "body": "🦆💚",
+   "url": "https://www.instagram.com/p/DhFfrXDn0hf/",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 321,
+   "kind": "news",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-18T10:00:18.000Z",
+   "createdAt": "2026-12-18T10:37:37.958Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo TikTok 新影片「🐈‍⬛🖤」：13 秒室內舞蹈",
+   "body": "Momo 個人 TikTok 2026-12-18 18:00（台北時間）發布新影片「🐈‍⬛🖤 #momo #모모」，13 秒室內舞蹈片段，發布約 20 分鐘播放數已達 10.8 萬。",
+   "url": "",
+   "accountLabel": "",
+   "sourceLabel": "Momo TikTok"
+  },
+  {
    "id": 316,
    "kind": "ig_post",
    "members": [
@@ -1793,6 +1844,23 @@
    "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4067207",
    "accountLabel": "",
    "sourceLabel": "TVBS 新聞"
+  },
+  {
+   "id": 325,
+   "kind": "news",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-18T06:26:26.000Z",
+   "createdAt": "2026-12-18T11:24:23.140Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉《Just Makeup》第 2 季今日集數登場：官方提醒 17:00（韓國時間）Coupang Play 播出",
+   "body": "TWICE 官方 Facebook 2026 年 12 月 18 日 14:26（台北時間）發文：「<저스트 메이크업 시즌2> 잠시 후 5PM #트와이스 #나연 이 출연합니다!」（《Just Makeup》第 2 季稍後 17:00 娜璉登場），附 Coupang Play 連結。娜璉是第 2 季 5 位 MC 之一（與太妍、潤娥、Winter、張度練搭檔，11 月 17 日公布、11 月 27 日首播，每週五 17:00 韓國時間更新，共 10 集）；5 位 MC 依回合與任務輪替主持，今日（12 月 18 日，台北時間 16:00）集數由娜璉登場。製作單位 12 月 1 日製作發表會說明，娜璉是考量全球市場而邀請的 MC。",
+   "url": "",
+   "accountLabel": "",
+   "sourceLabel": "最新消息"
   },
   {
    "id": 299,
@@ -6258,6 +6326,57 @@
   }
  ],
  "stories": [
+  {
+   "id": 326,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-18T11:22:13.000Z",
+   "createdAt": "2026-12-18T11:24:42.976Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發影片：白色攝影棚裡的透明人體模型（影片 0:27）",
+   "url": "https://www.instagram.com/stories/jy_piece/4054825878487260525",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 323,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-18T10:51:37.000Z",
+   "createdAt": "2026-12-18T10:55:13.584Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發自己的輪播貼文：穿薄荷綠連帽上衣、靠在棕色皮椅上，手提包包把手",
+   "url": "https://www.instagram.com/stories/jy_piece/4054810476516394862",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 322,
+   "kind": "ig_story",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-18T10:44:44.000Z",
+   "createdAt": "2026-12-18T10:55:13.583Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 限動",
+   "body": "官方轉發貼文：TWICE 11 週年快閃店《TWICE THE THRILL》香港站，12/30–1/24 合和商場 3 樓 325 號舖，Lovely 遊樂園主視覺",
+   "url": "https://www.instagram.com/stories/twicetagram/4054807013338291398",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 315,
    "kind": "ig_story",
