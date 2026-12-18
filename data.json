@@ -1,10 +1,10 @@
 {
- "syncedAt": "2026-12-18T09:22:07Z",
+ "syncedAt": "2026-12-18T10:22:07Z",
  "counts": {
-  "updates": 260,
+  "updates": 265,
   "photos": 106,
-  "stories": 8,
-  "schedules": 30
+  "stories": 14,
+  "schedules": 31
  },
  "sheets": [],
  "photos": [
@@ -1642,6 +1642,74 @@
  ],
  "updates": [
   {
+   "id": 316,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-18T09:46:58.000Z",
+   "createdAt": "2026-12-18T10:23:52.508Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4054777934378306885",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 317,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-18T09:46:45.000Z",
+   "createdAt": "2026-12-18T10:23:52.508Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4054777864283704449",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 318,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-18T09:43:59.000Z",
+   "createdAt": "2026-12-18T10:23:52.508Z",
+   "mediaType": "carousel",
+   "likes": 69783,
+   "comments": 335,
+   "title": "Sana Instagram 貼文",
+   "body": "初次見面，我是哈瑟倫💭❤︎\n吃飯前拍一張留念🍚\n👭\n心情很好，再拍一張留念🌳\n1\n2\n3 貝蒂醬🖤",
+   "url": "https://www.instagram.com/p/DhFda99mE0t/",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 319,
+   "kind": "ig_post",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-18T09:29:05.000Z",
+   "createdAt": "2026-12-18T10:23:52.509Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/momo/4054768936247026260",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 306,
    "kind": "ig_post",
    "members": [
@@ -1674,6 +1742,23 @@
    "url": "https://www.instagram.com/stories/twicetagram/4054755474502534193",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
+  },
+  {
+   "id": 309,
+   "kind": "news",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-18T08:06:57.000Z",
+   "createdAt": "2026-12-18T09:26:10.231Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉列入「2027 Music Core in Japan」首波陣容：2027 年 3 月 13–14 日埼玉 Belluna Dome",
+   "body": "MBC 12 月 18 日公布「2027 Music Core in Japan」首波演出陣容，TWICE 娜璉在列。活動將於 2027 年 3 月 13 日（六）與 14 日（日）在日本埼玉 Belluna Dome 舉行兩天。首波陣容共 17 組：A2O LITE、A2O SOUL、ALPHA DRIVE ONE、AND2BLE、CORTIS、EVAN、ILLIT、NCT JNJM（Jeno、Jaemin）、NEXZ、NiziU、NMIXX、oftheblue、TUIDE、TWICE 娜璉、TWS、WayV、東方神起允浩。主辦表示後續還會追加陣容，活動規模與時長將比往年更大，並安排參演藝人的特別合作舞台；官方 X 與特設網站已於 12 月 18 日公開，第一波預售抽選預定 12 月 26 日 12:00 至 2027 年 1 月 3 日 23:59（日本時間）受理。娜璉登台日期（13 日或 14 日）尚未公布；同週末 3 月 13 日 MISAMO 將在高雄時代櫻花季演出。來源：Soompi 2026-12-18 報導（引 MBC 公布）。",
+   "url": "https://www.soompi.com/article/1898400wpp/2027-music-core-in-japan-announces-1st-lineup",
+   "accountLabel": "",
+   "sourceLabel": "Soompi"
   },
   {
    "id": 303,
@@ -6174,6 +6259,108 @@
  ],
  "stories": [
   {
+   "id": 315,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-18T09:55:10.000Z",
+   "createdAt": "2026-12-18T10:10:11.711Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發貼文：與三人合照，文字寫著沒人指派的回宿舍競賽中",
+   "url": "https://www.instagram.com/stories/jy_piece/4054782067505708014",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 314,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-18T09:55:05.000Z",
+   "createdAt": "2026-12-18T10:10:11.711Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發貼文，宣傳 tvN《그냥사람친구》今晚 8:35 第 4 集：與朱宇宰在比利時街頭的合照，文字寫著沒人指派的回宿舍競賽",
+   "url": "https://www.instagram.com/stories/jy_piece/4054782020562915560",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 313,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-18T09:54:55.000Z",
+   "createdAt": "2026-12-18T10:10:11.711Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發劇照：灰色連帽上衣、手持手機的側臉劇照",
+   "url": "https://www.instagram.com/stories/jy_piece/4054781947347134042",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 312,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-18T09:46:58.000Z",
+   "createdAt": "2026-12-18T09:54:29.220Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發自己剛發的夜晚散步貼文：戴黑帽、穿白色圖案 T 恤與黑外套，在夜晚公園欄杆旁雙手指向 T 恤圖案。",
+   "url": "https://www.instagram.com/stories/m.by__sana/4054777934378306885",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 311,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-18T09:46:45.000Z",
+   "createdAt": "2026-12-18T09:54:29.220Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發自己剛發的夜晚散步貼文：戴黑色毛帽的近照自拍，背景是夜晚的樹木與路燈，畫面有龍貓與貓巴士貼紙。",
+   "url": "https://www.instagram.com/stories/m.by__sana/4054777864283704449",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 310,
+   "kind": "ig_story",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-18T09:29:05.000Z",
+   "createdAt": "2026-12-18T09:39:31.678Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 限動",
+   "body": "Momo 轉發自己 ReFa 貼文（梳子保養）",
+   "url": "https://www.instagram.com/stories/momo/4054768936247026260",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 308,
    "kind": "ig_story",
    "members": [
@@ -6693,6 +6880,19 @@
     "sana",
     "momo",
     "misamo"
+   ],
+   "category": "concert",
+   "sourceLabel": "",
+   "sourceUrl": ""
+  },
+  {
+   "title": "娜璉「2027 Music Core in Japan」（埼玉）",
+   "desc": "MBC「2027 Music Core in Japan」2027 年 3 月 13–14 日在埼玉 Belluna Dome 舉行，娜璉列入首波 17 組陣容（登台日未公布，後續追加陣容預定）。第一波預售抽選 2026 年 12 月 26 日 12:00 至 2027 年 1 月 3 日 23:59（日本時間）。來源：Soompi 2026-12-18（引 MBC 公布）。",
+   "startsAt": "2027-03-13T04:00:00.000Z",
+   "endsAt": "2027-03-14T04:00:00.000Z",
+   "location": "日本埼玉 Belluna Dome",
+   "members": [
+    "nayeon"
    ],
    "category": "concert",
    "sourceLabel": "",
