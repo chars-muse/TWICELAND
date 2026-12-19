@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-19T02:22:07Z",
+ "syncedAt": "2026-12-19T03:22:07Z",
  "counts": {
-  "updates": 278,
+  "updates": 279,
   "photos": 128,
-  "stories": 15,
+  "stories": 14,
   "schedules": 31
  },
  "sheets": [],
@@ -2006,6 +2006,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 337,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-19T03:22:09.664Z",
+   "createdAt": "2026-12-19T03:22:52.750Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 發行東京國立競技場歷史性演唱會的 Live DVD 與 Blu-ray",
+   "body": "TWICE 發行東京國立競技場歷史性演唱會的 Live DVD 與 Blu-ray — 主題重點 - JYP 娛樂於12月3日宣布，TWICE 已發行收錄她們4月28日在東京國立競技場演唱會完整現場影像的 DVD 與 Blu-ray。 ...以...的歷史，以及首位海外藝人...，000名觀眾。 - 在同一篇音樂彙整報導中，抒情歌手韓東根將於 KST 下午6點發行他親自製作的單曲 'I Wanted to Tell You'。摘要 K-pop 天團 TWICE 正讓粉絲重溫團體生涯中最重要的里程碑之一，透過發行一張 ne",
+   "url": "https://topic.adisad.com/i/f872b5a68d062cff871d91fe5a8fb6a7",
+   "accountLabel": "",
+   "sourceLabel": "topic.adisad.com"
+  },
   {
    "id": 335,
    "kind": "news",
@@ -7084,23 +7101,6 @@
    "body": "官方轉發貼文：TWICE 11 週年快閃店《TWICE THE THRILL》台北站主視覺海報（LOVELYS 遊樂園主題），2026-12-30～2027-01-10 於新光三越信義 A9 9F 舉行。",
    "url": "https://www.instagram.com/stories/twicetagram/4054642387635975190",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 292,
-   "kind": "ig_story",
-   "members": [
-    "twice"
-   ],
-   "publishedAt": "2026-12-18T03:05:55.000Z",
-   "createdAt": "2026-12-18T03:11:04.168Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "TWICE Instagram 限動",
-   "body": "TWICE JAPAN SEASON'S GREETINGS 2027「CHAT 24/7」官方周邊實拍陣容公開；JYP FLAGSHIP TOKYO 將舉辦 JAPAN SEASON'S GREETINGS 2027 POPUP STORE，今日 12:00（日本時間）起開放一般先到先得來店預約，期間 2026-12-21～2027-01-17（年末年始 2026-12-30～2027-01-03 休業）",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4054576086912707734",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
    "sourceLabel": "Instagram 限動"
   }
  ],
