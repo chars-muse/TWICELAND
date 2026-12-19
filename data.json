@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-19T06:22:07Z",
+ "syncedAt": "2026-12-19T09:22:07Z",
  "counts": {
-  "updates": 279,
+  "updates": 280,
   "photos": 128,
-  "stories": 12,
+  "stories": 10,
   "schedules": 31
  },
  "sheets": [],
@@ -2006,6 +2006,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 338,
+   "kind": "ig_post",
+   "members": [
+    "tzuyu"
+   ],
+   "publishedAt": "2026-12-19T08:37:28.000Z",
+   "createdAt": "2026-12-19T09:23:33.237Z",
+   "mediaType": "video",
+   "likes": 69151,
+   "comments": 445,
+   "title": "子瑜 Instagram 貼文",
+   "body": "AAA",
+   "url": "https://www.instagram.com/reel/DhH6UrzR9Jf/",
+   "accountLabel": "子瑜",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 337,
    "kind": "news",
@@ -7033,40 +7050,6 @@
    "body": "Momo 轉發自己 ReFa 貼文（梳子保養）",
    "url": "https://www.instagram.com/stories/momo/4054768936247026260",
    "accountLabel": "Momo",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 308,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-18T09:22:01.000Z",
-   "createdAt": "2026-12-18T09:23:46.802Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發自己的 ReFa 貼文：手持粉色心形香水瓶、白色露肩針織上衣，介紹 ReFa 香氛系列（#PR #ReFa #ReFa_MISAMO）。",
-   "url": "https://www.instagram.com/stories/m.by__sana/4054765379623796608",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 305,
-   "kind": "ig_story",
-   "members": [
-    "momo"
-   ],
-   "publishedAt": "2026-12-18T09:02:20.000Z",
-   "createdAt": "2026-12-18T09:10:24.718Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Momo Instagram 限動",
-   "body": "Momo 首本寫真《Yes, I am MOMO》幕後花絮：Momo 在青苔造景棚拍中抱著愛犬入鏡，附 YouTube 幕後影片連結貼紙 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
-   "url": "https://www.instagram.com/stories/twicetagram/4054755474502534193",
-   "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
   }
  ],
