@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-19T15:22:07Z",
+ "syncedAt": "2026-12-19T16:22:07Z",
  "counts": {
   "updates": 281,
   "photos": 134,
-  "stories": 1,
+  "stories": 0,
   "schedules": 31
  },
  "sheets": [],
@@ -6994,25 +6994,7 @@
    "createdAt": "2026-12-10T15:17:09.244Z"
   }
  ],
- "stories": [
-  {
-   "id": 329,
-   "kind": "ig_story",
-   "members": [
-    "momo"
-   ],
-   "publishedAt": "2026-12-18T15:40:45.000Z",
-   "createdAt": "2026-12-18T15:56:13.720Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Momo Instagram 限動",
-   "body": "Momo 發《Yes, I am MOMO. Behind the Scenes》幕後花絮限動：Momo 在青苔造景棚拍中與兩隻小狗入鏡，附 YouTube 連結貼紙 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
-   "url": "https://www.instagram.com/stories/momo/4054956003077747854",
-   "accountLabel": "Momo",
-   "sourceLabel": "Instagram 限動"
-  }
- ],
+ "stories": [],
  "schedules": [
   {
    "title": "志效 JYP bubble 個人聊天關閉",
