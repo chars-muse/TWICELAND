@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-19T09:22:07Z",
+ "syncedAt": "2026-12-19T10:22:07Z",
  "counts": {
-  "updates": 280,
+  "updates": 281,
   "photos": 128,
-  "stories": 10,
+  "stories": 4,
   "schedules": 31
  },
  "sheets": [],
@@ -2006,6 +2006,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 339,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-19T09:09:01.000Z",
+   "createdAt": "2026-12-19T09:28:49.648Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "THE THRILL 台北快閃店預約頁限用手機：VOOK 桌機開啟只顯示「請使用行動裝置開啟」",
+   "body": "TWICE 11 週年快閃店《TWICE THE THRILL》台北場線上預約將於 2026 年 12 月 21 日 18:00（台北時間）於 VOOK 開放，預約對象為 12 月 30 日至 2027 年 1 月 3 日入場場次。本輪實測 VOOK 官方預約頁（https://vook.space/zh/32/twice-2027）：以桌機開啟時頁面僅顯示「請使用行動裝置開啟」「本服務僅支援手機使用，請使用手機開啟」，預約須改用手機進行。此限制未見於先前主辦公布的詳細資訊，建議預約前先用手機註冊 VOOK 帳號並登入。快閃店期間 2026 年 12 月 30 日至 2027 年 1 月 10 日，地點新光三越信義新天地 A9 9F；12 月 30 日至 1 月 3 日僅線上預約，1 月 4 日至 10 日現場排隊領號碼牌。來源：VOOK 官方預約頁實測（2026-12-19 17:28 台北時間抓取），手機限制以 VOOK 頁面實測為準。",
+   "url": "https://vook.space/zh/32/twice-2027",
+   "accountLabel": "",
+   "sourceLabel": "VOOK 官方預約頁"
+  },
   {
    "id": 338,
    "kind": "ig_post",
@@ -6948,108 +6965,6 @@
    "body": "官方轉發貼文：TWICE 11 週年快閃店《TWICE THE THRILL》香港站，12/30–1/24 合和商場 3 樓 325 號舖，Lovely 遊樂園主視覺",
    "url": "https://www.instagram.com/stories/twicetagram/4054807013338291398",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 315,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-18T09:55:10.000Z",
-   "createdAt": "2026-12-18T10:10:11.711Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發貼文：與三人合照，文字寫著沒人指派的回宿舍競賽中",
-   "url": "https://www.instagram.com/stories/jy_piece/4054782067505708014",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 314,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-18T09:55:05.000Z",
-   "createdAt": "2026-12-18T10:10:11.711Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發貼文，宣傳 tvN《그냥사람친구》今晚 8:35 第 4 集：與朱宇宰在比利時街頭的合照，文字寫著沒人指派的回宿舍競賽",
-   "url": "https://www.instagram.com/stories/jy_piece/4054782020562915560",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 313,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-18T09:54:55.000Z",
-   "createdAt": "2026-12-18T10:10:11.711Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發劇照：灰色連帽上衣、手持手機的側臉劇照",
-   "url": "https://www.instagram.com/stories/jy_piece/4054781947347134042",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 312,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-18T09:46:58.000Z",
-   "createdAt": "2026-12-18T09:54:29.220Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發自己剛發的夜晚散步貼文：戴黑帽、穿白色圖案 T 恤與黑外套，在夜晚公園欄杆旁雙手指向 T 恤圖案。",
-   "url": "https://www.instagram.com/stories/m.by__sana/4054777934378306885",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 311,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-18T09:46:45.000Z",
-   "createdAt": "2026-12-18T09:54:29.220Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發自己剛發的夜晚散步貼文：戴黑色毛帽的近照自拍，背景是夜晚的樹木與路燈，畫面有龍貓與貓巴士貼紙。",
-   "url": "https://www.instagram.com/stories/m.by__sana/4054777864283704449",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 310,
-   "kind": "ig_story",
-   "members": [
-    "momo"
-   ],
-   "publishedAt": "2026-12-18T09:29:05.000Z",
-   "createdAt": "2026-12-18T09:39:31.678Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Momo Instagram 限動",
-   "body": "Momo 轉發自己 ReFa 貼文（梳子保養）",
-   "url": "https://www.instagram.com/stories/momo/4054768936247026260",
-   "accountLabel": "Momo",
    "sourceLabel": "Instagram 限動"
   }
  ],
