@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-20T02:22:07Z",
+ "syncedAt": "2026-12-20T03:22:07Z",
  "counts": {
-  "updates": 282,
+  "updates": 285,
   "photos": 134,
-  "stories": 0,
+  "stories": 1,
   "schedules": 31
  },
  "sheets": [],
@@ -2102,6 +2102,57 @@
   }
  ],
  "updates": [
+  {
+   "id": 343,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-20T03:20:45.000Z",
+   "createdAt": "2026-12-20T03:24:55.579Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/_zyozyo/4056033099866040314",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 344,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-20T03:19:53.000Z",
+   "createdAt": "2026-12-20T03:24:55.579Z",
+   "mediaType": "carousel",
+   "likes": 12126,
+   "comments": 175,
+   "title": "志效 Instagram 貼文",
+   "body": "週末就是要這樣過🐈‍⬛🐈‍⬛🐈‍⬛",
+   "url": "https://www.instagram.com/p/DhJ7DcjGZen/",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 341,
+   "kind": "news",
+   "members": [
+    "dahyun"
+   ],
+   "publishedAt": "2026-12-20T03:00:00.000Z",
+   "createdAt": "2026-12-20T03:23:12.890Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE的多賢確定將以嘉賓身分出演「J.Y. PARK CONCERT 〈WET〉 IN JAPAN」！",
+   "body": "已確定TWICE的多賢將以嘉賓身分出演2027年1月30日(六)、31日(日)於Kanadevia Hall舉行的「J.Y. PARK CONCERT <WET> IN JAPAN」！\nJ.Y. Park在日本的個人演唱會自2016年1月首次舉辦以來，繼2023年1月、2025年2月、2026年2月之後，本次為通算第5次。此外，為期2天的演出也是自2025年以來再次舉辦。\n30多年來一直活躍於韓國音樂界第一線，並推出了無數熱門歌曲的J.Y. Park。2026年7月23日發行了最新單曲「WET」，而以該標題命名的巡迴演出日本站，終於將於2027年1月舉行！\n請務必期待J.Y. Park與多賢帶來的特別舞台！\n「J.Y. PARK CONCERT <WET> IN JAPAN」的門票目前正開放售票平台優先預購，至12月21日(一)為止。\n詳情請查看演出特設網站♪\n【演出資訊】\n《演出概要》\nJ.Y. PARK CONCERT <WET> IN JAPAN\n■日期時間\n2027年1月30日(六) 開場17:00 / 開演18:00\n2027年1月31日(日) 開場16:00 / 開演17:00\n■會場\n東京 Kanadevia Hall（TOKYO DOME CITY HALL）\n《門票價格》\n門票價格(全席指定・含稅)：15,500日圓\n※另需支付500日圓(含稅)飲料費\n《門票受理資訊》\n■售票平台優先預購(抽選)\n〜2026年12月21日(一) 23:59\n■售票平台最終優先預購(抽選)\n2026年12月24日(四) 18:00〜2027年1月5日(二) 23:59\n「J.Y. PARK CONCERT <WET> IN JAPAN」詳情 & 購票申請請點此！\nBACK\nJOIN\nLOGIN\nSUPPORT\n隱私政策\n會員規約\n關於特定商業交易法的標示\n建議使用環境\n幫助／聯絡我們\nTWICE OFFICIAL SITE\nONCE JAPAN MOBILE\nONCE W MEMBER\n&copy; Warner Music Japan Inc.",
+   "url": "https://oncejapan.com/news/detail/2087",
+   "accountLabel": "",
+   "sourceLabel": "ONCE JAPAN"
+  },
   {
    "id": 340,
    "kind": "news",
@@ -7014,7 +7065,25 @@
    "createdAt": "2026-12-10T15:17:09.244Z"
   }
  ],
- "stories": [],
+ "stories": [
+  {
+   "id": 342,
+   "kind": "ig_story",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-20T03:20:45.000Z",
+   "createdAt": "2026-12-20T03:24:39.973Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 限動",
+   "body": "志效轉發自己剛發的輪播貼文「weekend done right🐈‍⬛🐈‍⬛🐈‍⬛」：戴黑色毛帽、黑皮衣外套坐在棕色扶手椅上，灰色襪套配黑芭蕾鞋。來源貼文 https://www.instagram.com/p/DhJ7DcjGZen/",
+   "url": "https://www.instagram.com/stories/_zyozyo/4056033099866040314",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  }
+ ],
  "schedules": [
   {
    "title": "志效 JYP bubble 個人聊天關閉",
