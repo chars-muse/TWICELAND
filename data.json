@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-20T05:22:07Z",
+ "syncedAt": "2026-12-20T09:22:07Z",
  "counts": {
-  "updates": 289,
+  "updates": 294,
   "photos": 134,
-  "stories": 2,
+  "stories": 4,
   "schedules": 32
  },
  "sheets": [],
@@ -2102,6 +2102,96 @@
   }
  ],
  "updates": [
+  {
+   "id": 351,
+   "kind": "news",
+   "members": [
+    "jeongyeon",
+    "jihyo",
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-20T09:22:13.493Z",
+   "createdAt": "2026-12-20T09:22:58.661Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 隊長志效在 21 年後離開 JYP",
+   "body": "TWICE 的朴志效。照片：Instagram TWICE 的朴志效宣布離開 JYP Entertainment，結束了她在該經紀公司 21 年的時光，成為這支 K-pop 女團**離開公司**的第三位成員。朴志效於 10 月 21 日星期三在 Instagram 發布的手寫信中分享了這個消息。她也透露，她已成立自己的公司 EMITHAUS，開啟事業的新篇章。她寫道：「經過 21 年，我自幼便開始與 JYP Entertainment 的旅程已劃下句點。」... ***閱讀***：**繼定延之後，TWICE 的彩瑛",
+   "url": "https://entertainment.inquirer.net/687433/twices-leader-jihyo-leaves-jyp-after-21-years-launches-new-company",
+   "accountLabel": "",
+   "sourceLabel": "entertainment.inquirer.net"
+  },
+  {
+   "id": 352,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-20T09:15:39.000Z",
+   "createdAt": "2026-12-20T09:24:36.754Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056211726507048163",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 353,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-20T09:14:56.000Z",
+   "createdAt": "2026-12-20T09:24:36.754Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056211366828783331",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 354,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-20T09:06:16.000Z",
+   "createdAt": "2026-12-20T09:24:36.754Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4056207003084212536",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 355,
+   "kind": "ig_post",
+   "members": [
+    "mina",
+    "misamo",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-20T09:00:02.000Z",
+   "createdAt": "2026-12-20T09:24:36.754Z",
+   "mediaType": "carousel",
+   "likes": 25927,
+   "comments": 175,
+   "title": "Mina、Sana、Momo Instagram 貼文",
+   "body": "Made\n#MISAMO #MINA",
+   "url": "https://www.instagram.com/p/DhKiBGLn3gG/",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 349,
    "kind": "news",
@@ -7139,6 +7229,43 @@
   }
  ],
  "stories": [
+  {
+   "id": 356,
+   "kind": "ig_story",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-20T09:14:56.000Z",
+   "createdAt": "2026-12-20T09:24:36.754Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 限動",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056211366828783331",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 350,
+   "kind": "ig_story",
+   "members": [
+    "mina",
+    "misamo",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-20T09:06:16.000Z",
+   "createdAt": "2026-12-20T09:13:14.095Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina、Sana、Momo Instagram 限動",
+   "body": "TWICE 官方限動轉分享 TWICE JAPAN「Made #MISAMO #MINA」輪播貼文：Mina 酒紅色無袖上衣、長黑波浪髮半身特寫，右手輕觸臉頰望向鏡頭（來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/ ）",
+   "url": "https://www.instagram.com/stories/twicetagram/4056207003084212536",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 347,
    "kind": "ig_story",
