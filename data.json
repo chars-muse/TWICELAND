@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-20T10:22:07Z",
+ "syncedAt": "2026-12-20T11:22:07Z",
  "counts": {
   "updates": 294,
   "photos": 134,
-  "stories": 5,
+  "stories": 6,
   "schedules": 32
  },
  "sheets": [],
@@ -7229,6 +7229,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 358,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-20T10:10:47.000Z",
+   "createdAt": "2026-12-20T10:47:14.492Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "轉發 DAZED KOREA Reel：定延 DAZED KOREA 一月號畫報影片，一隻手輕拍她的頭（복복복），黑禮服長髮與紅色造型兩段，宣傳她在電影《新兵：軍醫院鬧鬼》中飾演護理軍官。",
+   "url": "https://www.instagram.com/stories/jy_piece/4056239474614011106",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 357,
    "kind": "ig_story",
