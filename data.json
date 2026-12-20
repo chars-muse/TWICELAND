@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-20T15:22:07Z",
+ "syncedAt": "2026-12-20T16:22:07Z",
  "counts": {
-  "updates": 294,
+  "updates": 295,
   "photos": 145,
-  "stories": 6,
+  "stories": 7,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 360,
+   "kind": "ig_post",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-20T15:40:43.000Z",
+   "createdAt": "2026-12-20T16:23:44.383Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 貼文",
+   "body": "我有好好穿著喔🩵",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4056405534172764488",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 351,
    "kind": "news",
@@ -7402,6 +7419,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 359,
+   "kind": "ig_story",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-20T15:40:43.000Z",
+   "createdAt": "2026-12-20T15:58:20.925Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 限動",
+   "body": "有好好穿著喔🩵",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4056405534172764488",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 358,
    "kind": "ig_story",
