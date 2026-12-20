@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-19T16:22:07Z",
+ "syncedAt": "2026-12-20T02:22:07Z",
  "counts": {
-  "updates": 281,
+  "updates": 282,
   "photos": 134,
   "stories": 0,
   "schedules": 31
@@ -2102,6 +2102,26 @@
   }
  ],
  "updates": [
+  {
+   "id": 340,
+   "kind": "news",
+   "members": [
+    "nayeon",
+    "jeongyeon",
+    "sana",
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-20T02:23:54.645Z",
+   "createdAt": "2026-12-20T02:24:19.024Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE — 最新消息 (Dec 19, 2026)",
+   "body": "# TWICE — 最新消息 (Dec 19, 2026) 最後查看於 34 分鐘前 3 個來源 · 30 天內 233 則報導 A 0 B 3 C 0 詳細資訊 ↓ 2026-12-19 · 今日簡報 ## TWICE 志效將主持 D Awards 2027，成員們分享新照片與發言 一家媒體報導，TWICE 成員志效將與李鍾元及辛叡恩一同主持 D Awards 2027。[1]2026-12-18 一家媒體報導，定延表達了對比利時薯條的讚賞，稱其為性感的食物。[2]2026-12-18 一家媒體報導，Sana 在角色展示前擺出姿勢。[4]2026-12-18 一家媒體報導，娜璉公開了一張對鏡自拍，該自拍 dre",
+   "url": "https://starfeed.com/star/twice/today",
+   "accountLabel": "",
+   "sourceLabel": "starfeed.com"
+  },
   {
    "id": 339,
    "kind": "news",
