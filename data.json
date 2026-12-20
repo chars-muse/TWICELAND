@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-20T04:22:07Z",
+ "syncedAt": "2026-12-20T05:22:07Z",
  "counts": {
-  "updates": 287,
+  "updates": 289,
   "photos": 134,
   "stories": 2,
   "schedules": 32
@@ -2103,6 +2103,25 @@
  ],
  "updates": [
   {
+   "id": 349,
+   "kind": "news",
+   "members": [
+    "momo",
+    "sana",
+    "mina"
+   ],
+   "publishedAt": "2026-12-20T03:57:55.000Z",
+   "createdAt": "2026-12-20T04:28:38.063Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "2027 時代櫻花季票價曝光：999–4,999 元，MISAMO 3 月 13 日場次 12 月 23 日 uniopen 優先、24 日全面啟售",
+   "body": "NOWnews 今日新聞 2026 年 12 月 20 日 11:57（台北時間）整理 2027 時代櫻花季完整卡司與票價：活動 2027 年 3 月 12–14 日高雄夢時代正對面廣場，MISAMO 於 3 月 13 日演出。票價：一般區 999 元、搖滾漫遊區站席 1,499 元、搖滾 A、B 區座位 2,999 元、超級搖滾區座位 3,999 元、超級搖滾座位 VIP 4,999 元。售票：12 月 23 日中午 12 點 uniopen 聯名卡優先購票，12 月 24 日全面啟售（確切時間未公布），ibon 售票系統（活動頁尚未公開）。票價與卡司由門市宣傳海報提前曝光，客服證實海報屬公開訊息；主辦尚未正式公布完整資訊，詳細售票規則待主辦公布。來源：NOWnews 今日新聞（實際開啟核對發布時間與票價表）。",
+   "url": "https://www.nownews.com/news/6902295",
+   "accountLabel": "",
+   "sourceLabel": "NOWnews 今日新聞"
+  },
+  {
    "id": 343,
    "kind": "ig_post",
    "members": [
@@ -2152,6 +2171,23 @@
    "url": "https://www.instagram.com/p/DhJ4ySxEjcL/",
    "accountLabel": "",
    "sourceLabel": "JYP FLAGSHIP TOKYO 官方 IG"
+  },
+  {
+   "id": 348,
+   "kind": "news",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-20T03:00:01.000Z",
+   "createdAt": "2026-12-20T04:28:28.841Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延登上 DAZED KOREA 2027 年 1 月號畫報「VITAL SIGNS」：一月號開放預購",
+   "body": "DAZED KOREA 官方 IG 2026 年 12 月 20 日 11:00（台北時間）發布 6 圖輪播，定延為共同作者：以演員身分拍攝 2027 年 1 月號畫報「VITAL SIGNS」，紅唇與紅色造型為主視覺，內頁含定延談護理軍官角色與演技的引言。一月號已開放預購（雜誌 IG 主頁連結）。定延 11:54 以限動轉分享此貼文。來源：DAZED KOREA 官方 Instagram 貼文 DhJ4ycDkjWO（IG 連接器直讀核對）。",
+   "url": "https://www.instagram.com/p/DhJ4ycDkjWO/",
+   "accountLabel": "",
+   "sourceLabel": "DAZED KOREA 官方 IG"
   },
   {
    "id": 341,
@@ -4906,6 +4942,23 @@
    "sourceLabel": "Instagram"
   },
   {
+   "id": 119,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-12T13:46:45.000Z",
+   "createdAt": "2026-12-12T14:23:33.007Z",
+   "mediaType": "video",
+   "likes": 55886,
+   "comments": 315,
+   "title": "Sana Instagram 貼文",
+   "body": "SANA Hearts2Hearts",
+   "url": "https://www.instagram.com/reel/Dg2cXdIyb3n/",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 120,
    "kind": "ig_post",
    "members": [
@@ -5116,23 +5169,6 @@
    "title": "娜璉、Mina、Sana、Momo Instagram 貼文",
    "body": "2026 MUSIC BANK 全球音樂節 日本站\n與娜璉 & MISAMO 一起 🫶🏻\n#TWICE #MISAMO #미사모\n#NAYEON #나연",
    "url": "https://www.instagram.com/p/Dg2VCHZEqeZ/",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram"
-  },
-  {
-   "id": 119,
-   "kind": "ig_post",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-12T12:42:05.000Z",
-   "createdAt": "2026-12-12T14:23:33.007Z",
-   "mediaType": "video",
-   "likes": 55886,
-   "comments": 315,
-   "title": "Sana Instagram 貼文",
-   "body": "SANA Hearts2Hearts",
-   "url": "https://www.instagram.com/reel/Dg2cXdIyb3n/",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
   },
