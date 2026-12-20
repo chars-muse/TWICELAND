@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T14:22:07Z",
+ "syncedAt": "2026-12-20T15:22:07Z",
  "counts": {
   "updates": 294,
   "photos": 145,
@@ -4414,23 +4414,6 @@
    "sourceLabel": "Instagram"
   },
   {
-   "id": 119,
-   "kind": "ig_post",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-14T04:00:05.000Z",
-   "createdAt": "2026-12-12T14:23:33.007Z",
-   "mediaType": "video",
-   "likes": 55886,
-   "comments": 315,
-   "title": "Sana Instagram 貼文",
-   "body": "SANA Hearts2Hearts",
-   "url": "https://www.instagram.com/reel/Dg2cXdIyb3n/",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram"
-  },
-  {
    "id": 187,
    "kind": "ig_post",
    "members": [
@@ -5218,6 +5201,23 @@
    "title": "TWICE Instagram 貼文",
    "body": "",
    "url": "https://www.instagram.com/stories/twicetagram/4050550817785873443",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 119,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-12T13:46:45.000Z",
+   "createdAt": "2026-12-12T14:23:33.007Z",
+   "mediaType": "video",
+   "likes": 55886,
+   "comments": 315,
+   "title": "Sana Instagram 貼文",
+   "body": "SANA Hearts2Hearts",
+   "url": "https://www.instagram.com/reel/Dg2cXdIyb3n/",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
   },
