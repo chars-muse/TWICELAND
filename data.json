@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-20T09:22:07Z",
+ "syncedAt": "2026-12-20T10:22:07Z",
  "counts": {
   "updates": 294,
   "photos": 134,
-  "stories": 4,
+  "stories": 5,
   "schedules": 32
  },
  "sheets": [],
@@ -7230,6 +7230,26 @@
  ],
  "stories": [
   {
+   "id": 357,
+   "kind": "ig_story",
+   "members": [
+    "mina",
+    "misamo",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-20T09:15:39.000Z",
+   "createdAt": "2026-12-20T09:29:18.849Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina、Sana、Momo Instagram 限動",
+   "body": "TWICE JAPAN 官方限動：轉發「Made #MISAMO #MINA」輪播貼文第 2 張，Mina 酒紅色長洋裝蹲姿拿紅色復古電話聽筒。來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056211726507048163",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 356,
    "kind": "ig_story",
    "members": [
@@ -7241,7 +7261,7 @@
    "likes": 0,
    "comments": 0,
    "title": "TWICE Instagram 限動",
-   "body": "",
+   "body": "TWICE JAPAN 官方限動：轉發「Made #MISAMO #MINA」輪播貼文第 1 張，Mina 酒紅色無袖上衣半身特寫、右手托臉頰。來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/",
    "url": "https://www.instagram.com/stories/jypetwice_japan/4056211366828783331",
    "accountLabel": "TWICE JAPAN OFFICIAL",
    "sourceLabel": "Instagram 限動"
