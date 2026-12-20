@@ -1,10 +1,10 @@
 {
- "syncedAt": "2026-12-20T03:22:07Z",
+ "syncedAt": "2026-12-20T04:22:07Z",
  "counts": {
-  "updates": 285,
+  "updates": 287,
   "photos": 134,
-  "stories": 1,
-  "schedules": 31
+  "stories": 2,
+  "schedules": 32
  },
  "sheets": [],
  "photos": [
@@ -2137,6 +2137,23 @@
    "sourceLabel": "Instagram"
   },
   {
+   "id": 345,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-20T03:00:04.000Z",
+   "createdAt": "2026-12-20T03:29:09.892Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "JYP FLAGSHIP TOKYO 推出 JYP × PHOTOGRAY 聯名相框：TWICE 九位成員相框 12 月 21–29 日期間限定登場",
+   "body": "JYP FLAGSHIP TOKYO 官方 IG 2026 年 12 月 20 日 11:00（台北時間）公布：店內期間限定推出「2026 JYP X PHOTOGRAY AGAIN」聯名拍貼相框，期間 2026 年 12 月 21 日（週一）至 29 日（週二），陣容含 J.Y. Park、TWICE、ITZY、Xdinary Heroes、KickFlip。輪播共 7 張：首圖為陣容總覽，第 3、4 張為 TWICE 相框樣式（娜璉、定延、Momo、Sana、志效、Mina、多賢、彩瑛、子瑜九位成員四格相框）。地點：東京代官山 JYP FLAGSHIP TOKYO（Forestgate Daikanyama MAIN 棟 B1F）。來源：JYP FLAGSHIP TOKYO 官方 Instagram 貼文 DhJ4ySxEjcL（IG 連接器直讀核對）。",
+   "url": "https://www.instagram.com/p/DhJ4ySxEjcL/",
+   "accountLabel": "",
+   "sourceLabel": "JYP FLAGSHIP TOKYO 官方 IG"
+  },
+  {
    "id": 341,
    "kind": "news",
    "members": [
@@ -2172,6 +2189,26 @@
    "url": "https://starfeed.com/star/twice/today",
    "accountLabel": "",
    "sourceLabel": "starfeed.com"
+  },
+  {
+   "id": 346,
+   "kind": "news",
+   "members": [
+    "jeongyeon",
+    "dahyun",
+    "nayeon",
+    "sana"
+   ],
+   "publishedAt": "2026-12-20T00:39:00.000Z",
+   "createdAt": "2026-12-20T03:29:23.051Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "12 月女團成員品牌評價榜公布：定延第 18、多賢第 24、娜璉第 28、Sana 第 29",
+   "body": "韓國企業評判研究所公布 2026 年 12 月女團成員品牌評價榜（Soompi 2026 年 12 月 20 日 08:39 台北時間報導）：以 740 位女團成員為對象，分析 2026 年 11 月 20 日至 12 月 20 日的消費者參與、媒體曝光、溝通與社群認知指數。TWICE 四位成員進入前 30 名：定延第 18 名、多賢第 24 名、娜璉第 28 名、Sana 第 29 名。榜首為 RESCENE 的 Woni（指數 4,984,360），第 2 名 IVE 張員瑛、第 3 名 RESCENE Minami。來源：Soompi 英文報導（實際開啟核對全文與發布時間）。",
+   "url": "https://www.soompi.com/article/1898600wpp/december-girl-group-member-brand-reputation-rankings-announced-8",
+   "accountLabel": "",
+   "sourceLabel": "Soompi"
   },
   {
    "id": 339,
@@ -4869,23 +4906,6 @@
    "sourceLabel": "Instagram"
   },
   {
-   "id": 119,
-   "kind": "ig_post",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-12T13:46:45.000Z",
-   "createdAt": "2026-12-12T14:23:33.007Z",
-   "mediaType": "video",
-   "likes": 55886,
-   "comments": 315,
-   "title": "Sana Instagram 貼文",
-   "body": "SANA Hearts2Hearts",
-   "url": "https://www.instagram.com/reel/Dg2cXdIyb3n/",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram"
-  },
-  {
    "id": 120,
    "kind": "ig_post",
    "members": [
@@ -5096,6 +5116,23 @@
    "title": "娜璉、Mina、Sana、Momo Instagram 貼文",
    "body": "2026 MUSIC BANK 全球音樂節 日本站\n與娜璉 & MISAMO 一起 🫶🏻\n#TWICE #MISAMO #미사모\n#NAYEON #나연",
    "url": "https://www.instagram.com/p/Dg2VCHZEqeZ/",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 119,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-12T12:42:05.000Z",
+   "createdAt": "2026-12-12T14:23:33.007Z",
+   "mediaType": "video",
+   "likes": 55886,
+   "comments": 315,
+   "title": "Sana Instagram 貼文",
+   "body": "SANA Hearts2Hearts",
+   "url": "https://www.instagram.com/reel/Dg2cXdIyb3n/",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
   },
@@ -7067,6 +7104,23 @@
  ],
  "stories": [
   {
+   "id": 347,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-20T03:54:59.000Z",
+   "createdAt": "2026-12-20T04:11:31.574Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉分享 DAZED KOREA 2027 年 1 月號「VITAL SIGNS」畫報貼文",
+   "url": "https://www.instagram.com/stories/jy_piece/4056050332433241348",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 342,
    "kind": "ig_story",
    "members": [
@@ -7439,6 +7493,19 @@
     "tzuyu"
    ],
    "category": "award",
+   "sourceLabel": "",
+   "sourceUrl": ""
+  },
+  {
+   "title": "多賢客串「J.Y. PARK CONCERT <WET> IN JAPAN」",
+   "desc": "多賢以特別嘉賓身分出演 J.Y. Park 日本演唱會：2027-01-30 17:00 開場／18:00 開演、01-31 16:00 開場／17:00 開演。全席指定 15,500 日圓（另加飲料費 500 日圓）。售票平台優先抽選至 2026-12-21 23:59（日本時間），最終優先抽選 12-24 18:00 至 2027-01-05 23:59。來源：ONCE JAPAN 2026-12-20 公告 id 2087。",
+   "startsAt": "2027-01-30T10:00:00.000Z",
+   "endsAt": "2027-01-31T04:00:00.000Z",
+   "location": "東京 Kanadevia Hall（TOKYO DOME CITY HALL）",
+   "members": [
+    "dahyun"
+   ],
+   "category": "concert",
    "sourceLabel": "",
    "sourceUrl": ""
   },
