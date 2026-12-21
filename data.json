@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T01:22:07Z",
+ "syncedAt": "2026-12-21T02:22:07Z",
  "counts": {
-  "updates": 296,
+  "updates": 297,
   "photos": 145,
-  "stories": 8,
+  "stories": 9,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 364,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T02:00:03.000Z",
+   "createdAt": "2026-12-21T02:24:17.511Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "🚂販售期間\n2026年12月21日(一)11:00〜2027年1月17日(日)23:59 TWICE JAPAN SEASON'S GREETINGS 2027 “CHAT 24/7”\n官方周邊商品決定開放線上販售！",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056717256807772310",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 362,
    "kind": "ig_post",
@@ -7436,6 +7453,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 363,
+   "kind": "ig_story",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T02:00:03.000Z",
+   "createdAt": "2026-12-21T02:11:37.636Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 限動",
+   "body": "TWICE JAPAN SEASON'S GREETINGS 2027「CHAT 24/7」官方周邊通信販售決定！販售期間 2026年12月21日11:00〜2027年1月17日23:59（日本時間）",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056717256807772310",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 361,
    "kind": "ig_story",
