@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T05:22:07Z",
+ "syncedAt": "2026-12-21T06:22:07Z",
  "counts": {
-  "updates": 299,
+  "updates": 303,
   "photos": 145,
-  "stories": 7,
+  "stories": 11,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,74 @@
   }
  ],
  "updates": [
+  {
+   "id": 371,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T05:29:34.000Z",
+   "createdAt": "2026-12-21T06:23:29.152Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822712248240562",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 372,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T05:29:27.000Z",
+   "createdAt": "2026-12-21T06:23:29.152Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822648586950359",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 373,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T05:29:20.000Z",
+   "createdAt": "2026-12-21T06:23:29.152Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822590185418632",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 374,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T05:29:12.000Z",
+   "createdAt": "2026-12-21T06:23:29.152Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822528839776732",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 366,
    "kind": "news",
@@ -7487,6 +7555,74 @@
   }
  ],
  "stories": [
+  {
+   "id": 370,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T05:29:34.000Z",
+   "createdAt": "2026-12-21T05:59:19.591Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 4 張：黑白封面，白色圖案針織毛衣盤腿而坐，紅色 W",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822712248240562",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 369,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T05:29:27.000Z",
+   "createdAt": "2026-12-21T05:59:19.591Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 3 張：米色針織毛帽與連身服站立，藍色 W 封面",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822648586950359",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 368,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T05:29:20.000Z",
+   "createdAt": "2026-12-21T05:59:19.591Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 2 張：黑色拉鍊針織外套與短褲跪坐，紫色 W 封面",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822590185418632",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 367,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T05:29:12.000Z",
+   "createdAt": "2026-12-21T05:59:19.591Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 1 張：米色費爾島針織毛衣與白色緊身褲，紅色 W 封面",
+   "url": "https://www.instagram.com/stories/twicetagram/4056822528839776732",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 363,
    "kind": "ig_story",
