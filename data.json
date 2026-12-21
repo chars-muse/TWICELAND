@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T10:22:07Z",
+ "syncedAt": "2026-12-21T11:22:07Z",
  "counts": {
   "updates": 316,
   "photos": 145,
-  "stories": 15,
+  "stories": 17,
   "schedules": 32
  },
  "sheets": [],
@@ -7779,6 +7779,46 @@
   }
  ],
  "stories": [
+  {
+   "id": 397,
+   "kind": "ig_story",
+   "members": [
+    "sana",
+    "misamo",
+    "mina",
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T10:24:18.000Z",
+   "createdAt": "2026-12-21T10:40:50.121Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana、Mina、Momo Instagram 限動",
+   "body": "Sana 轉發日本官方 MISAMO「Singular」Sana 宣傳照第 2 張：酒紅色無袖上衣，俯臥托腮望向鏡頭。",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056971052679888378",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 396,
+   "kind": "ig_story",
+   "members": [
+    "sana",
+    "misamo",
+    "mina",
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T10:24:07.000Z",
+   "createdAt": "2026-12-21T10:40:50.121Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana、Mina、Momo Instagram 限動",
+   "body": "Sana 轉發日本官方 MISAMO「Singular」Sana 宣傳照第 1 張：酒紅色無袖上衣與深紅皮裙，米黃背景前傾望向鏡頭。",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056970966067408991",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 388,
    "kind": "ig_story",
