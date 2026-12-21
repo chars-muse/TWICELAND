@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T07:22:07Z",
+ "syncedAt": "2026-12-21T08:22:07Z",
  "counts": {
-  "updates": 308,
+  "updates": 309,
   "photos": 145,
-  "stories": 15,
+  "stories": 16,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 385,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T08:00:57.000Z",
+   "createdAt": "2026-12-21T08:24:47.419Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "2026 MAMA AWARDS 幕後花絮 林娜璉 #TWICE #트와이스 #NAYEON #나연\n#NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/twicetagram/4056898900614335443",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 378,
    "kind": "ig_post",
@@ -7640,6 +7657,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 384,
+   "kind": "ig_story",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T08:00:57.000Z",
+   "createdAt": "2026-12-21T08:10:52.803Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 限動",
+   "body": "TWICE 官方限動：IM NAYEON 2026 MAMA AWARDS Behind the Scenes 幕後影片宣傳，娜璉與工作人員低頭祈禱畫面，附 YouTube 連結貼紙 #TWICE #NAYEON #NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/twicetagram/4056898900614335443",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 383,
    "kind": "ig_story",
