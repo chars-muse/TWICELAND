@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T11:22:07Z",
+ "syncedAt": "2026-12-21T13:22:07Z",
  "counts": {
-  "updates": 316,
+  "updates": 319,
   "photos": 145,
-  "stories": 17,
+  "stories": 18,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,57 @@
   }
  ],
  "updates": [
+  {
+   "id": 398,
+   "kind": "ig_post",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T13:19:41.000Z",
+   "createdAt": "2026-12-21T13:24:35.077Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 貼文",
+   "body": "定延 恭喜演員出道🤍 《新兵》超好看的!!",
+   "url": "https://www.instagram.com/stories/momo/4057059325758253344",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 399,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T13:10:30.000Z",
+   "createdAt": "2026-12-21T13:24:35.077Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "💚 💚 定延",
+   "url": "https://www.instagram.com/stories/nayeonyny/4057054707485785961",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 400,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T13:09:05.000Z",
+   "createdAt": "2026-12-21T13:24:35.077Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "有趣\n好笑\n感人\n還有一點點可怕\n♥️♥️♥️ 定延\n請多多支持《新兵》💚",
+   "url": "https://www.instagram.com/stories/nayeonyny/4057053989605687409",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 394,
    "kind": "ig_post",
@@ -7779,6 +7830,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 401,
+   "kind": "ig_story",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T13:19:41.000Z",
+   "createdAt": "2026-12-21T13:24:35.077Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 限動",
+   "body": "定延 恭喜演員出道🤍 《新兵》超好看的!!",
+   "url": "https://www.instagram.com/stories/momo/4057059325758253344",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 397,
    "kind": "ig_story",
