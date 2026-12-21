@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T09:22:07Z",
+ "syncedAt": "2026-12-21T10:22:07Z",
  "counts": {
-  "updates": 314,
+  "updates": 316,
   "photos": 145,
-  "stories": 16,
+  "stories": 15,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,40 @@
   }
  ],
  "updates": [
+  {
+   "id": 394,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T10:24:18.000Z",
+   "createdAt": "2026-12-21T10:25:57.312Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056971052679888378",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 395,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T10:24:07.000Z",
+   "createdAt": "2026-12-21T10:25:57.312Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056970966067408991",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 389,
    "kind": "ig_post",
@@ -8008,23 +8042,6 @@
    "body": "有好好穿著喔🩵",
    "url": "https://www.instagram.com/stories/mina_sr_my/4056405534172764488",
    "accountLabel": "Mina",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 358,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-20T10:10:47.000Z",
-   "createdAt": "2026-12-20T10:47:14.492Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "轉發 DAZED KOREA Reel：定延 DAZED KOREA 一月號畫報影片，一隻手輕拍她的頭（복복복），黑禮服長髮與紅色造型兩段，宣傳她在電影《新兵：軍醫院鬧鬼》中飾演護理軍官。",
-   "url": "https://www.instagram.com/stories/jy_piece/4056239474614011106",
-   "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
  ],
