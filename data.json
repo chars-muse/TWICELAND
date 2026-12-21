@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T15:22:07Z",
+ "syncedAt": "2026-12-21T16:22:07Z",
  "counts": {
   "updates": 336,
   "photos": 159,
@@ -8342,6 +8342,24 @@
  ],
  "stories": [
   {
+   "id": 434,
+   "kind": "ig_story",
+   "members": [
+    "nayeon",
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T15:17:14.000Z",
+   "createdAt": "2026-12-21T15:26:30.970Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉、彩瑛 Instagram 限動",
+   "body": "娜璉轉發彩瑛限動：手機鎖定畫面顯示 7:21，彩瑛寫久違見面就被拿手機換桌布，標記 娜璉。",
+   "url": "https://www.instagram.com/stories/nayeonyny/4057118498009607736",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 418,
    "kind": "ig_story",
    "members": [
@@ -8678,26 +8696,6 @@
    "body": "官方轉發日本官方 MISAMO「Singular」Sana 宣傳照",
    "url": "https://www.instagram.com/stories/twicetagram/4056931833593149345",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 387,
-   "kind": "ig_story",
-   "members": [
-    "sana",
-    "misamo",
-    "mina",
-    "momo"
-   ],
-   "publishedAt": "2026-12-21T09:05:11.000Z",
-   "createdAt": "2026-12-21T09:09:49.722Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana、Mina、Momo Instagram 限動",
-   "body": "MISAMO「Singular」Sana 宣傳照第 2 張（側躺），分享日本官方新貼文",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4056931228983176299",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
    "sourceLabel": "Instagram 限動"
   }
  ],
