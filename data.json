@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T06:22:07Z",
+ "syncedAt": "2026-12-21T07:22:07Z",
  "counts": {
-  "updates": 303,
+  "updates": 308,
   "photos": 145,
-  "stories": 11,
+  "stories": 15,
   "schedules": 32
  },
  "sheets": [],
@@ -2276,6 +2276,74 @@
  ],
  "updates": [
   {
+   "id": 378,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:08:16.000Z",
+   "createdAt": "2026-12-21T07:24:02.241Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872385452921921",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 379,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:08:11.000Z",
+   "createdAt": "2026-12-21T07:24:02.241Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872342100621195",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 380,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:07:56.000Z",
+   "createdAt": "2026-12-21T07:24:02.241Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872217907460118",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 381,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:07:45.000Z",
+   "createdAt": "2026-12-21T07:24:02.241Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872126622539596",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 371,
    "kind": "ig_post",
    "members": [
@@ -2359,6 +2427,23 @@
    "url": "https://entertainment.inquirer.net/694991/twices-chaeyoung-talks-about-lethargy-confusion-post-jyp-exit/amp",
    "accountLabel": "",
    "sourceLabel": "entertainment.inquirer.net"
+  },
+  {
+   "id": 375,
+   "kind": "news",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T04:00:12.000Z",
+   "createdAt": "2026-12-21T06:32:57.177Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana 登上 W Korea Edition 2027 年 1 月號封面：與 alo 冬季系列合作「feel alive」畫報公開",
+   "body": "W Korea 官方 IG 2026 年 12 月 21 日 12:00（台北時間）發布 4 圖輪播：Sana 為 W Korea Edition Vol.1（2027 年 1 月號）封面，與運動品牌 alo 冬季 Atelier 系列合作，主題「feel alive」，封面文案「與 alo 一起迎接新季節的平衡」。4 張封面造型：米色費爾島針織毛衣配白色緊身褲（紅 W）、黑色拉鍊針織外套跪坐（紫 W）、米色針織毛帽與連身服站立（藍 W）、黑白封面白色圖案針織毛衣盤腿而坐（紅 W）。攝影 목정욱、時尚總監 김신、造型 오소율。TWICE 官方限動 13:29 轉發 4 張封面。來源：W Korea 官方 Instagram 貼文 DhMkfFrGPyd（IG 連接器直讀核對發布時間與內文，照片目視確認 Sana 入鏡）。",
+   "url": "https://www.instagram.com/p/DhMkfFrGPyd/",
+   "accountLabel": "",
+   "sourceLabel": "W Korea 官方 IG"
   },
   {
    "id": 364,
@@ -7555,6 +7640,74 @@
   }
  ],
  "stories": [
+  {
+   "id": 383,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:08:16.000Z",
+   "createdAt": "2026-12-21T07:25:24.589Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發 W Korea Edition Vol.1 2027 年 1 月號「feel alive」封面（紅色 W，黑白照白色針織盤坐）",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872385452921921",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 382,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:08:11.000Z",
+   "createdAt": "2026-12-21T07:25:24.589Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發 W Korea Edition Vol.1 2027 年 1 月號「feel alive」封面（藍色 W，米色費爾島針織與毛帽）",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872342100621195",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 377,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:07:56.000Z",
+   "createdAt": "2026-12-21T07:10:41.791Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 2 張：黑色拉鍊針織外套與短褲跪坐，紫色 W 封面（來源貼文 https://www.instagram.com/p/DhMkfFrGPyd/）",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872217907460118",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 376,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-21T07:07:45.000Z",
+   "createdAt": "2026-12-21T07:10:41.791Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 1 張：米色費爾島針織毛衣與白色緊身褲，紅色 W 封面（來源貼文 https://www.instagram.com/p/DhMkfFrGPyd/）",
+   "url": "https://www.instagram.com/stories/m.by__sana/4056872126622539596",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 370,
    "kind": "ig_story",
