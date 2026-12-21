@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T13:56:12Z",
+ "syncedAt": "2026-12-21T14:22:07Z",
  "counts": {
-  "updates": 319,
+  "updates": 322,
   "photos": 159,
-  "stories": 18,
+  "stories": 20,
   "schedules": 32
  },
  "sheets": [],
@@ -2488,6 +2488,23 @@
  ],
  "updates": [
   {
+   "id": 406,
+   "kind": "ig_post",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T13:23:14.000Z",
+   "createdAt": "2026-12-21T13:32:50.161Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/momo/4057061125584476490",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 398,
    "kind": "ig_post",
    "members": [
@@ -2539,6 +2556,23 @@
    "sourceLabel": "Instagram"
   },
   {
+   "id": 407,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T12:49:59.000Z",
+   "createdAt": "2026-12-21T13:33:42.434Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "THE THRILL 台北場次時間：第一場 11:10、第二場 12:10（12 月 30 日預約截圖核對）",
+   "body": "TWICE 11 週年快閃店《TWICE THE THRILL》台北站（新光三越信義新天地 A9 9F，2026 年 12 月 30 日至 2027 年 1 月 10 日）場次時間曝光：12 月 21 日晚間公開的 12 月 30 日預約完成截圖顯示第一場 11:10、第二場 12:10（兩張預約完成截圖核對）。12 月 31 日場次照同一場次表推定第二場同為 12:10 入場，仍請以個人 VOOK 預約頁顯示為準（Vook 僅支援手機開啟）。來源：12 月 30 日預約完成截圖核對。",
+   "url": "",
+   "accountLabel": "",
+   "sourceLabel": "最新消息"
+  },
+  {
    "id": 394,
    "kind": "ig_post",
    "members": [
@@ -2571,6 +2605,26 @@
    "url": "https://www.instagram.com/stories/m.by__sana/4056970966067408991",
    "accountLabel": "Sana",
    "sourceLabel": "Instagram"
+  },
+  {
+   "id": 405,
+   "kind": "news",
+   "members": [
+    "jeongyeon",
+    "sana",
+    "mina",
+    "tzuyu"
+   ],
+   "publishedAt": "2026-12-21T09:50:00.000Z",
+   "createdAt": "2026-12-21T13:28:27.742Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana、Mina、子瑜出席定延電影《新兵：軍醫院鬧鬼》VIP 試映應援",
+   "body": "定延主演電影《新兵：軍醫院鬧鬼》2026 年 12 月 21 日晚間於首爾 CGV 龍山 I-Park Mall 舉行 VIP 試映。Sana 與 Mina 現身拍照牆應援（韓媒 TopStarNews 照片核對，18:50 韓國時間發稿）；子瑜現場照與 8 秒影片已入 TWICELAND 照片牆（X 巡邏 19:22 台北時間入牆 #427/#428）。粉絲整理另稱志效、多賢、彩瑛亦到場，未見韓媒照片核對。Momo 同日晚間 21:19（台北時間）限動標記定延祝賀演員出道並稱電影好看（限動 #401）。電影 12 月 30 日上映。來源：TopStarNews（Sana、Mina VIP 試映照片，實際開啟核對）。",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306196",
+   "accountLabel": "",
+   "sourceLabel": "TopStarNews"
   },
   {
    "id": 389,
@@ -8043,6 +8097,180 @@
  ],
  "stories": [
   {
+   "id": 416,
+   "kind": "ig_story",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T14:05:10.000Z",
+   "createdAt": "2026-12-21T14:13:10.451Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 限動",
+   "body": "官方分享演唱會電影《TWICE: THIS IS FOR… YOU》海報：九人舞台合照，2027 年 2 月 5 日上映（IN CINEMAS FEBRUARY 5），標 Live Nation、Bleecker Street Films、Crosswalk Movies",
+   "url": "https://www.instagram.com/stories/twicetagram/4057082220732102669",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 415,
+   "kind": "ig_story",
+   "members": [
+    "jihyo",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T14:01:54.000Z",
+   "createdAt": "2026-12-21T14:13:10.451Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效、定延 Instagram 限動",
+   "body": "志效與定延在磚牆前擁抱合照，附黑愛心，標 定延",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057080578216797731",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 414,
+   "kind": "ig_story",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T13:58:09.000Z",
+   "createdAt": "2026-12-21T14:13:10.451Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 限動",
+   "body": "志效拍《新兵》試映台上主創上台，寫「托俞演員的福，久違的 TWICE 團體聚會 定延」；原生限動影片，IG 未提供 MP4",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057078705568957386",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 413,
+   "kind": "ig_story",
+   "members": [
+    "chaeyoung",
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T13:52:33.000Z",
+   "createdAt": "2026-12-21T13:58:43.468Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "彩瑛、娜璉 Instagram 限動",
+   "body": "彩瑛手機鎖定畫面：桌布被娜璉換成娜璉自拍，寫「然後久違一見面就突然把手機拿走換了桌布的人 娜璉 🪽」",
+   "url": "https://www.instagram.com/stories/chaeyo.0/4057075873349114279",
+   "accountLabel": "彩瑛",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 412,
+   "kind": "ig_story",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T13:51:35.000Z",
+   "createdAt": "2026-12-21T13:58:43.468Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 限動",
+   "body": "志效用手比愛心對著《新兵》試映台上，寫「💚💚💚💚愛你💚💚💚💚 定延」；原生限動影片，IG 未提供 MP4",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057075385399980335",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 411,
+   "kind": "ig_story",
+   "members": [
+    "jihyo",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T13:50:41.000Z",
+   "createdAt": "2026-12-21T13:58:43.468Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效、定延 Instagram 限動",
+   "body": "志效拍定延《新兵》試映台上講話，寫「全世界最恭喜你💋 請多多收看《新兵》🪽 定延」；原生限動影片，IG 未提供 MP4",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057074981270290525",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 410,
+   "kind": "ig_story",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T13:41:29.000Z",
+   "createdAt": "2026-12-21T13:58:43.468Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 限動",
+   "body": "Momo 轉發 Miu Miu 照片：戴方框眼鏡抱著玩偶，站在聖誕樹旁",
+   "url": "https://www.instagram.com/stories/momo/4057070297277333474",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 409,
+   "kind": "ig_story",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T13:32:55.000Z",
+   "createdAt": "2026-12-21T13:43:39.639Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "彩瑛 Instagram 限動",
+   "body": "愛心成功><",
+   "url": "https://www.instagram.com/stories/chaeyo.0/4057065988993789005",
+   "accountLabel": "彩瑛",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 408,
+   "kind": "ig_story",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T13:32:10.000Z",
+   "createdAt": "2026-12-21T13:43:39.639Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "彩瑛 Instagram 限動",
+   "body": "請多多收看《新兵》~.~\n恭喜我們姐姐出道🩵☃️ 定延",
+   "url": "https://www.instagram.com/stories/chaeyo.0/4057065613980959204",
+   "accountLabel": "彩瑛",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 404,
+   "kind": "ig_story",
+   "members": [
+    "momo",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T13:23:14.000Z",
+   "createdAt": "2026-12-21T13:27:53.245Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、定延 Instagram 限動",
+   "body": "Momo 與定延自拍影片：兩人臉貼臉比 YA，標 定延 💚，畫面下方另有一小張合照；原生限動影片，IG 未提供 MP4",
+   "url": "https://www.instagram.com/stories/momo/4057061125584476490",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 401,
    "kind": "ig_story",
    "members": [
@@ -8054,9 +8282,45 @@
    "likes": 0,
    "comments": 0,
    "title": "Momo Instagram 限動",
-   "body": "定延 恭喜演員出道🤍 《新兵》超好看的!!",
+   "body": "Momo 在《新兵》試映現場拍台上主創合照（定延黑洋裝長靴），寫「定延 恭喜演員出道🤍 《新兵》超好看的!!」",
    "url": "https://www.instagram.com/stories/momo/4057059325758253344",
    "accountLabel": "Momo",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 403,
+   "kind": "ig_story",
+   "members": [
+    "nayeon",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T13:10:30.000Z",
+   "createdAt": "2026-12-21T13:27:53.245Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉、定延 Instagram 限動",
+   "body": "娜璉與定延自拍合照：娜璉戴帽子眼鏡穿毛毛外套，定延臉頰兩顆綠愛心，標 定延 💚💚",
+   "url": "https://www.instagram.com/stories/nayeonyny/4057054707485785961",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 402,
+   "kind": "ig_story",
+   "members": [
+    "nayeon",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T13:09:05.000Z",
+   "createdAt": "2026-12-21T13:27:53.245Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉、定延 Instagram 限動",
+   "body": "娜璉在定延電影《新兵：軍醫院鬧鬼》試映現場拍定延台上照片，寫「有趣、好笑、感人、有一點點可怕♥♥♥ 定延 請多多支持《新兵》💚」",
+   "url": "https://www.instagram.com/stories/nayeonyny/4057053989605687409",
+   "accountLabel": "娜璉",
    "sourceLabel": "Instagram 限動"
   },
   {
@@ -8191,177 +8455,6 @@
    "body": "Sana 轉發 W Korea Edition Vol.1 2027 年 1 月號「feel alive」封面（紅色 W，黑白照白色針織盤坐）",
    "url": "https://www.instagram.com/stories/m.by__sana/4056872385452921921",
    "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 382,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T07:08:11.000Z",
-   "createdAt": "2026-12-21T07:25:24.589Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea Edition Vol.1 2027 年 1 月號「feel alive」封面（藍色 W，米色費爾島針織與毛帽）",
-   "url": "https://www.instagram.com/stories/m.by__sana/4056872342100621195",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 377,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T07:07:56.000Z",
-   "createdAt": "2026-12-21T07:10:41.791Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 2 張：黑色拉鍊針織外套與短褲跪坐，紫色 W 封面（來源貼文 https://www.instagram.com/p/DhMkfFrGPyd/）",
-   "url": "https://www.instagram.com/stories/m.by__sana/4056872217907460118",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 376,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T07:07:45.000Z",
-   "createdAt": "2026-12-21T07:10:41.791Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 1 張：米色費爾島針織毛衣與白色緊身褲，紅色 W 封面（來源貼文 https://www.instagram.com/p/DhMkfFrGPyd/）",
-   "url": "https://www.instagram.com/stories/m.by__sana/4056872126622539596",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 370,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T05:29:34.000Z",
-   "createdAt": "2026-12-21T05:59:19.591Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 4 張：黑白封面，白色圖案針織毛衣盤腿而坐，紅色 W",
-   "url": "https://www.instagram.com/stories/twicetagram/4056822712248240562",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 369,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T05:29:27.000Z",
-   "createdAt": "2026-12-21T05:59:19.591Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 3 張：米色針織毛帽與連身服站立，藍色 W 封面",
-   "url": "https://www.instagram.com/stories/twicetagram/4056822648586950359",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 368,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T05:29:20.000Z",
-   "createdAt": "2026-12-21T05:59:19.591Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 2 張：黑色拉鍊針織外套與短褲跪坐，紫色 W 封面",
-   "url": "https://www.instagram.com/stories/twicetagram/4056822590185418632",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 367,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T05:29:12.000Z",
-   "createdAt": "2026-12-21T05:59:19.591Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "轉發 W Korea 貼文（Sana W Korea Edition 畫報）第 1 張：米色費爾島針織毛衣與白色緊身褲，紅色 W 封面",
-   "url": "https://www.instagram.com/stories/twicetagram/4056822528839776732",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 363,
-   "kind": "ig_story",
-   "members": [
-    "twice"
-   ],
-   "publishedAt": "2026-12-21T02:00:03.000Z",
-   "createdAt": "2026-12-21T02:11:37.636Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "TWICE Instagram 限動",
-   "body": "TWICE JAPAN SEASON'S GREETINGS 2027「CHAT 24/7」官方周邊通信販售決定！販售期間 2026年12月21日11:00〜2027年1月17日23:59（日本時間）",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4056717256807772310",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 361,
-   "kind": "ig_story",
-   "members": [
-    "nayeon",
-    "mina"
-   ],
-   "publishedAt": "2026-12-21T00:43:09.000Z",
-   "createdAt": "2026-12-21T01:02:35.737Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "娜璉、Mina Instagram 限動",
-   "body": "轉發 Mina 的限動：粉紅睡衣浴室鏡面自拍「잘입고있습니당🩵」（有好好穿著喔）",
-   "url": "https://www.instagram.com/stories/nayeonyny/4056678554484870080",
-   "accountLabel": "娜璉",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 359,
-   "kind": "ig_story",
-   "members": [
-    "mina"
-   ],
-   "publishedAt": "2026-12-20T15:40:43.000Z",
-   "createdAt": "2026-12-20T15:58:20.925Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Mina Instagram 限動",
-   "body": "有好好穿著喔🩵",
-   "url": "https://www.instagram.com/stories/mina_sr_my/4056405534172764488",
-   "accountLabel": "Mina",
    "sourceLabel": "Instagram 限動"
   }
  ],
