@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-21T08:22:07Z",
+ "syncedAt": "2026-12-21T09:22:07Z",
  "counts": {
-  "updates": 309,
+  "updates": 314,
   "photos": 145,
   "stories": 16,
   "schedules": 32
@@ -2276,6 +2276,77 @@
  ],
  "updates": [
   {
+   "id": 389,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T09:06:22.000Z",
+   "createdAt": "2026-12-21T09:23:42.410Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4056931833593149345",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 390,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T09:05:11.000Z",
+   "createdAt": "2026-12-21T09:23:42.411Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056931228983176299",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 391,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T09:04:38.000Z",
+   "createdAt": "2026-12-21T09:23:42.411Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056930960371516627",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 392,
+   "kind": "ig_post",
+   "members": [
+    "sana",
+    "misamo",
+    "mina",
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T09:00:02.000Z",
+   "createdAt": "2026-12-21T09:23:42.411Z",
+   "mediaType": "carousel",
+   "likes": 20820,
+   "comments": 119,
+   "title": "Sana、Mina、Momo Instagram 貼文",
+   "body": "Singular\n#MISAMO #SANA",
+   "url": "https://www.instagram.com/p/DhNG3ZIH-mv/",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 385,
    "kind": "ig_post",
    "members": [
@@ -2291,6 +2362,23 @@
    "url": "https://www.instagram.com/stories/twicetagram/4056898900614335443",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
+  },
+  {
+   "id": 393,
+   "kind": "news",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T07:17:23.000Z",
+   "createdAt": "2026-12-21T09:25:21.641Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延出席電影《新兵：軍醫院鬧鬼》媒體試映記者會，談演員出道心情",
+   "body": "定延 12 月 21 日下午出席在首爾龍山 CGV I-Park Mall 舉行的電影《新兵：軍醫院鬧鬼》（신병 더 무비: 군병원에 귀신이 산다）媒體試映與記者會。她在片中飾演護理軍官，表示出道第 12 年在大銀幕看到自己覺得既陌生又彆扭，但在導演與演員們的幫助下對成品感到滿意；也分享為習慣軍隊語氣，日常會不自覺對成員與家人用「다나까」語尾，逗笑全場。電影 12 月 30 日上映。",
+   "url": "https://www.mk.co.kr/en/movies/12239382",
+   "accountLabel": "",
+   "sourceLabel": "MK 每日經濟"
   },
   {
    "id": 378,
@@ -7658,6 +7746,66 @@
  ],
  "stories": [
   {
+   "id": 388,
+   "kind": "ig_story",
+   "members": [
+    "sana",
+    "misamo",
+    "mina",
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T09:06:22.000Z",
+   "createdAt": "2026-12-21T09:09:49.722Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana、Mina、Momo Instagram 限動",
+   "body": "官方轉發日本官方 MISAMO「Singular」Sana 宣傳照",
+   "url": "https://www.instagram.com/stories/twicetagram/4056931833593149345",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 387,
+   "kind": "ig_story",
+   "members": [
+    "sana",
+    "misamo",
+    "mina",
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T09:05:11.000Z",
+   "createdAt": "2026-12-21T09:09:49.722Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana、Mina、Momo Instagram 限動",
+   "body": "MISAMO「Singular」Sana 宣傳照第 2 張（側躺），分享日本官方新貼文",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056931228983176299",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 386,
+   "kind": "ig_story",
+   "members": [
+    "sana",
+    "misamo",
+    "mina",
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T09:04:38.000Z",
+   "createdAt": "2026-12-21T09:09:49.722Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana、Mina、Momo Instagram 限動",
+   "body": "MISAMO「Singular」Sana 宣傳照第 1 張（酒紅無袖上衣），分享日本官方新貼文",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4056930960371516627",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 384,
    "kind": "ig_story",
    "members": [
@@ -7877,63 +8025,6 @@
    "body": "轉發 DAZED KOREA Reel：定延 DAZED KOREA 一月號畫報影片，一隻手輕拍她的頭（복복복），黑禮服長髮與紅色造型兩段，宣傳她在電影《新兵：軍醫院鬧鬼》中飾演護理軍官。",
    "url": "https://www.instagram.com/stories/jy_piece/4056239474614011106",
    "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 357,
-   "kind": "ig_story",
-   "members": [
-    "mina",
-    "misamo",
-    "sana",
-    "momo"
-   ],
-   "publishedAt": "2026-12-20T09:15:39.000Z",
-   "createdAt": "2026-12-20T09:29:18.849Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Mina、Sana、Momo Instagram 限動",
-   "body": "TWICE JAPAN 官方限動：轉發「Made #MISAMO #MINA」輪播貼文第 2 張，Mina 酒紅色長洋裝蹲姿拿紅色復古電話聽筒。來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4056211726507048163",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 356,
-   "kind": "ig_story",
-   "members": [
-    "twice"
-   ],
-   "publishedAt": "2026-12-20T09:14:56.000Z",
-   "createdAt": "2026-12-20T09:24:36.754Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "TWICE Instagram 限動",
-   "body": "TWICE JAPAN 官方限動：轉發「Made #MISAMO #MINA」輪播貼文第 1 張，Mina 酒紅色無袖上衣半身特寫、右手托臉頰。來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4056211366828783331",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 350,
-   "kind": "ig_story",
-   "members": [
-    "mina",
-    "misamo",
-    "sana",
-    "momo"
-   ],
-   "publishedAt": "2026-12-20T09:06:16.000Z",
-   "createdAt": "2026-12-20T09:13:14.095Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Mina、Sana、Momo Instagram 限動",
-   "body": "TWICE 官方限動轉分享 TWICE JAPAN「Made #MISAMO #MINA」輪播貼文：Mina 酒紅色無袖上衣、長黑波浪髮半身特寫，右手輕觸臉頰望向鏡頭（來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/ ）",
-   "url": "https://www.instagram.com/stories/twicetagram/4056207003084212536",
-   "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
   }
  ],
