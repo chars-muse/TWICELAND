@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-21T03:22:07Z",
+ "syncedAt": "2026-12-21T04:22:07Z",
  "counts": {
-  "updates": 297,
+  "updates": 298,
   "photos": 145,
-  "stories": 8,
+  "stories": 7,
   "schedules": 32
  },
  "sheets": [],
@@ -7293,6 +7293,23 @@
    "sourceLabel": "www.seoulpulsenews.com"
   },
   {
+   "id": 365,
+   "kind": "news",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-01T00:00:00.000Z",
+   "createdAt": "2026-12-21T04:22:49.301Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 彩瑛坦承離開 JYP 後感到「提不起勁、有些迷惘」",
+   "body": "# TWICE 彩瑛坦承離開 JYP 後感到「提不起勁、有些迷惘」 | allkpop News 作者 hjang · 2026年12月20日 TWICE 的 **彩瑛** 向粉絲坦率分享了她今年年末有些不同以往的感受與近況。12月14日，彩瑛在粉絲交流平台上寫道：*「今年12月不太有年末的感覺。可能是因為我過去一直都在非常忙碌地與 ONCE（TWICE 的官方粉絲）見面中度過。」*她接著說道：*「我現在也不是什麼都沒做、只是在休息，但有時候會覺得有點提不起勁，覺得事情",
+   "url": "https://www.allkpop.com/article/2026/12/twices-chaeyoung-opens-up-about-feeling-lethargic-and-confused-after-leaving-jyp",
+   "accountLabel": "",
+   "sourceLabel": "www.allkpop.com"
+  },
+  {
    "id": 60,
    "kind": "ig_post",
    "members": [
@@ -7577,23 +7594,6 @@
    "body": "TWICE 官方限動轉分享 TWICE JAPAN「Made #MISAMO #MINA」輪播貼文：Mina 酒紅色無袖上衣、長黑波浪髮半身特寫，右手輕觸臉頰望向鏡頭（來源貼文 https://www.instagram.com/p/DhKiBGLn3gG/ ）",
    "url": "https://www.instagram.com/stories/twicetagram/4056207003084212536",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 347,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-20T03:54:59.000Z",
-   "createdAt": "2026-12-20T04:11:31.574Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉分享 DAZED KOREA 2027 年 1 月號「VITAL SIGNS」畫報貼文",
-   "url": "https://www.instagram.com/stories/jy_piece/4056050332433241348",
-   "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
  ],
