@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-21T04:22:07Z",
+ "syncedAt": "2026-12-21T05:22:07Z",
  "counts": {
-  "updates": 298,
+  "updates": 299,
   "photos": 145,
   "stories": 7,
   "schedules": 32
@@ -2275,6 +2275,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 366,
+   "kind": "news",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T05:22:12.216Z",
+   "createdAt": "2026-12-21T05:22:43.912Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 彩瑛談及自己感到「無精打采且迷茫」",
+   "body": "TWICE 彩瑛談及自己感到「無精打采且迷茫」 ... 彩瑛。照片：X TWICE 成員彩瑛於12月14日向粉絲分享了一篇坦誠的訊息，談到自離開 JYP Entertainment 後，自己偶爾會感到「無精打采」，覺得許多事情都很困難，也感到迷茫。彩瑛在粉絲溝通平台 Bubble 上發布的訊息中提到，12月並不怎麼有年末的感覺。 ... ***延伸閱讀：*** **TWICE 彩瑛在首張個人專輯中展現創意的自我** ... 彩瑛也感謝支持者的鼓勵，並坦承 h",
+   "url": "https://entertainment.inquirer.net/694991/twices-chaeyoung-talks-about-lethargy-confusion-post-jyp-exit/amp",
+   "accountLabel": "",
+   "sourceLabel": "entertainment.inquirer.net"
+  },
   {
    "id": 364,
    "kind": "ig_post",
