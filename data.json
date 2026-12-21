@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-20T16:22:07Z",
+ "syncedAt": "2026-12-21T01:22:07Z",
  "counts": {
-  "updates": 295,
+  "updates": 296,
   "photos": 145,
-  "stories": 7,
+  "stories": 8,
   "schedules": 32
  },
  "sheets": [],
@@ -2275,6 +2275,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 362,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T00:43:09.000Z",
+   "createdAt": "2026-12-21T01:24:23.367Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 1,
+   "title": "娜璉 Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/nayeonyny/4056678554484870080",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 360,
    "kind": "ig_post",
@@ -7419,6 +7436,24 @@
   }
  ],
  "stories": [
+  {
+   "id": 361,
+   "kind": "ig_story",
+   "members": [
+    "nayeon",
+    "mina"
+   ],
+   "publishedAt": "2026-12-21T00:43:09.000Z",
+   "createdAt": "2026-12-21T01:02:35.737Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉、Mina Instagram 限動",
+   "body": "轉發 Mina 的限動：粉紅睡衣浴室鏡面自拍「잘입고있습니당🩵」（有好好穿著喔）",
+   "url": "https://www.instagram.com/stories/nayeonyny/4056678554484870080",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 359,
    "kind": "ig_story",
