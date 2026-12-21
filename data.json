@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-21T14:22:07Z",
+ "syncedAt": "2026-12-21T15:22:07Z",
  "counts": {
-  "updates": 322,
+  "updates": 336,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2487,6 +2487,251 @@
   }
  ],
  "updates": [
+  {
+   "id": 433,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-21T15:17:14.000Z",
+   "createdAt": "2026-12-21T15:23:51.948Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 1,
+   "title": "娜璉 Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/nayeonyny/4057118498009607736",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 420,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T14:14:14.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4057086787591014089",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 421,
+   "kind": "ig_post",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-21T14:09:45.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 貼文",
+   "body": "《新兵》很好看 🙈\n姐姐好帥💚 定延",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4057084524352816776",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 422,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T14:05:10.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "THIS IS FOR… YOU",
+   "url": "https://www.instagram.com/stories/twicetagram/4057082220732102669",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 423,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T14:01:54.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "🖤 定延",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057080578216797731",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 431,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-21T14:00:16.000Z",
+   "createdAt": "2026-12-21T14:36:25.042Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "演唱會電影《TWICE: THIS IS FOR… YOU》正式海報公開：九人舞台合照，1 月 5 日開賣、2 月 5 日全球上映",
+   "body": "TWICE 與 Live Nation、Bleecker Street、Universal Documentaries 等聯名 IG 貼文於 2026 年 12 月 21 日 22:00（台北時間）公開演唱會電影《TWICE: THIS IS FOR… YOU》正式海報首看：九位成員坐在舞台邊的合照，海報標示「IN CINEMAS FEBRUARY 5」。貼文表示預告與售票將於 2027 年 1 月 5 日開始，電影 2027 年 2 月 5 日起於全球戲院（含 IMAX）上映，各地上映日期可能不同（馬來西亞 GSC 同步公布 2 月 3 日起上映、1 月 5 日售票）。TWICE 官方限動同晚轉發海報。來源：Live Nation Concerts × TWICE 聯名 Instagram 貼文 DhNoelPyQ6h（IG 連接器直讀核對文案與聯名帳號，海報目視確認九人入鏡）。",
+   "url": "https://www.instagram.com/p/DhNoelPyQ6h/",
+   "accountLabel": "",
+   "sourceLabel": "Live Nation × TWICE IG"
+  },
+  {
+   "id": 424,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T13:58:09.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "托俞演員的福，TWICE 寶貝們久違的全員聚會 定延",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057078705568957386",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 432,
+   "kind": "news",
+   "members": [
+    "jeongyeon",
+    "jihyo",
+    "chaeyoung",
+    "mina",
+    "nayeon",
+    "momo",
+    "sana",
+    "tzuyu"
+   ],
+   "publishedAt": "2026-12-21T13:58:09.000Z",
+   "createdAt": "2026-12-21T14:36:55.572Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延電影 VIP 試映到場名單更新：志效、彩瑛、Mina 限動確認到場，七位成員應援",
+   "body": "定延電影《新兵：軍醫院鬧鬼》2026 年 12 月 21 日晚間 VIP 試映到場名單更新（接續 #405）：志效限動拍下試映台上主創並寫「托俞演員的福，久違的 TWICE 團體聚會」，另有與定延擁抱合照；彩瑛限動祝賀「恭喜我們姐姐出道」並曬出被娜璉換成自拍的手機桌布；Mina 限動拍台上主創合照寫「《新兵》好好看，姐姐好帥氣」。加上先前已確認的 Sana、Mina 拍照牆（TopStarNews）、子瑜現場照（照片牆 #427/#428）與娜璉、Momo 會場限動，定延之外已有七位成員確認到場應援；多賢是否到場仍未見本人限動或韓媒照片核對。電影 12 月 30 日上映。來源：志效、彩瑛、Mina 本人 Instagram 限動（TWICELAND 限動 #408–#417，IG 連接器核對）。",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306202",
+   "accountLabel": "",
+   "sourceLabel": "成員 IG 限動"
+  },
+  {
+   "id": 425,
+   "kind": "ig_post",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T13:52:33.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "彩瑛 Instagram 貼文",
+   "body": "然後，久違地一見面就突然拿走我的手機，還把桌布換掉的那位\n娜璉 🪽",
+   "url": "https://www.instagram.com/stories/chaeyo.0/4057075873349114279",
+   "accountLabel": "彩瑛",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 426,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T13:51:35.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "💚💚💚💚愛你啦💚💚💚💚 定延",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057075385399980335",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 427,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T13:50:41.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "全世界最恭喜你💋\n請多多觀看《新兵》🪽",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057074981270290525",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 428,
+   "kind": "ig_post",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T13:41:29.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/momo/4057070297277333474",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 429,
+   "kind": "ig_post",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T13:32:55.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "彩瑛 Instagram 貼文",
+   "body": "愛心成功><",
+   "url": "https://www.instagram.com/stories/chaeyo.0/4057065988993789005",
+   "accountLabel": "彩瑛",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 430,
+   "kind": "ig_post",
+   "members": [
+    "chaeyoung"
+   ],
+   "publishedAt": "2026-12-21T13:32:10.000Z",
+   "createdAt": "2026-12-21T14:36:18.844Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "彩瑛 Instagram 貼文",
+   "body": "請多多觀看《新兵》~.~\n恭喜我們姊姊出道🩵☃️ 定延",
+   "url": "https://www.instagram.com/stories/chaeyo.0/4057065613980959204",
+   "accountLabel": "彩瑛",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 406,
    "kind": "ig_post",
@@ -8097,6 +8342,41 @@
  ],
  "stories": [
   {
+   "id": 418,
+   "kind": "ig_story",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-21T14:14:14.000Z",
+   "createdAt": "2026-12-21T14:27:40.740Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 限動",
+   "body": "官方轉發 Miu Miu 照片：Momo 戴方框眼鏡抱著玩偶，站在聖誕樹旁，Miu Miu Holiday 2026",
+   "url": "https://www.instagram.com/stories/twicetagram/4057086787591014089",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 417,
+   "kind": "ig_story",
+   "members": [
+    "mina",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-21T14:09:45.000Z",
+   "createdAt": "2026-12-21T14:27:40.740Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina、定延 Instagram 限動",
+   "body": "Mina 拍《新兵》試映台上主創合照（定延黑洋裝長靴站在台上），寫「《新兵》好好看 🙈 姐姐好帥氣💚 定延」",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4057084524352816776",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 416,
    "kind": "ig_story",
    "members": [
@@ -8197,6 +8477,23 @@
    "comments": 0,
    "title": "志效、定延 Instagram 限動",
    "body": "志效拍定延《新兵》試映台上講話，寫「全世界最恭喜你💋 請多多收看《新兵》🪽 定延」；原生限動影片，IG 未提供 MP4",
+   "url": "https://www.instagram.com/stories/_zyozyo/4057074981270290525",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 419,
+   "kind": "ig_story",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-21T13:50:41.000Z",
+   "createdAt": "2026-12-21T14:27:46.254Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 限動",
+   "body": "全世界最恭喜你了💋\n請多多關照新兵🪽",
    "url": "https://www.instagram.com/stories/_zyozyo/4057074981270290525",
    "accountLabel": "",
    "sourceLabel": "Instagram 限動"
@@ -8401,60 +8698,6 @@
    "body": "MISAMO「Singular」Sana 宣傳照第 2 張（側躺），分享日本官方新貼文",
    "url": "https://www.instagram.com/stories/jypetwice_japan/4056931228983176299",
    "accountLabel": "TWICE JAPAN OFFICIAL",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 386,
-   "kind": "ig_story",
-   "members": [
-    "sana",
-    "misamo",
-    "mina",
-    "momo"
-   ],
-   "publishedAt": "2026-12-21T09:04:38.000Z",
-   "createdAt": "2026-12-21T09:09:49.722Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana、Mina、Momo Instagram 限動",
-   "body": "MISAMO「Singular」Sana 宣傳照第 1 張（酒紅無袖上衣），分享日本官方新貼文",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4056930960371516627",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 384,
-   "kind": "ig_story",
-   "members": [
-    "nayeon"
-   ],
-   "publishedAt": "2026-12-21T08:00:57.000Z",
-   "createdAt": "2026-12-21T08:10:52.803Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "娜璉 Instagram 限動",
-   "body": "TWICE 官方限動：IM NAYEON 2026 MAMA AWARDS Behind the Scenes 幕後影片宣傳，娜璉與工作人員低頭祈禱畫面，附 YouTube 連結貼紙 #TWICE #NAYEON #NA_sty #BABY_ANGEL",
-   "url": "https://www.instagram.com/stories/twicetagram/4056898900614335443",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 383,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-21T07:08:16.000Z",
-   "createdAt": "2026-12-21T07:25:24.589Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea Edition Vol.1 2027 年 1 月號「feel alive」封面（紅色 W，黑白照白色針織盤坐）",
-   "url": "https://www.instagram.com/stories/m.by__sana/4056872385452921921",
-   "accountLabel": "Sana",
    "sourceLabel": "Instagram 限動"
   }
  ],
