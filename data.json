@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T09:22:07Z",
+ "syncedAt": "2026-12-22T10:22:07Z",
  "counts": {
-  "updates": 351,
+  "updates": 352,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2488,6 +2488,23 @@
  ],
  "updates": [
   {
+   "id": 479,
+   "kind": "ig_post",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-22T10:00:53.000Z",
+   "createdAt": "2026-12-22T10:23:52.714Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/momo/4057684046535397000",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 474,
    "kind": "ig_post",
    "members": [
@@ -2982,7 +2999,7 @@
    "members": [
     "momo"
    ],
-   "publishedAt": "2026-12-21T13:23:41.000Z",
+   "publishedAt": "2026-12-21T13:23:14.000Z",
    "createdAt": "2026-12-21T13:32:50.161Z",
    "mediaType": "video",
    "likes": 0,
@@ -8604,18 +8621,35 @@
  ],
  "stories": [
   {
+   "id": 478,
+   "kind": "ig_story",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-22T10:00:53.000Z",
+   "createdAt": "2026-12-22T10:09:30.410Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo Instagram 限動",
+   "body": "Momo 轉發 TWICE JAPAN MISAMO 貼文：Momo 穿酒紅色短洋裝配酒紅長靴，側躺全身照。",
+   "url": "https://www.instagram.com/stories/momo/4057684046535397000",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 473,
    "kind": "ig_story",
    "members": [
-    "sana"
+    "momo"
    ],
    "publishedAt": "2026-12-22T09:05:53.000Z",
    "createdAt": "2026-12-22T09:10:21.449Z",
    "mediaType": "image",
    "likes": 0,
    "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "TWICE JAPAN 轉發自家貼文，Sana 酒紅色短洋裝配酒紅長靴，側躺全身照",
+   "title": "Momo Instagram 限動",
+   "body": "TWICE JAPAN 轉發自家貼文，Momo 酒紅色短洋裝配酒紅長靴，側躺全身照",
    "url": "https://www.instagram.com/stories/jypetwice_japan/4057656358537373966",
    "accountLabel": "TWICE JAPAN OFFICIAL",
    "sourceLabel": "Instagram 限動"
@@ -8624,15 +8658,15 @@
    "id": 472,
    "kind": "ig_story",
    "members": [
-    "sana"
+    "momo"
    ],
    "publishedAt": "2026-12-22T09:05:21.000Z",
    "createdAt": "2026-12-22T09:10:21.449Z",
    "mediaType": "image",
    "likes": 0,
    "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "TWICE JAPAN 轉發自家貼文，Sana 黑長直髮、酒紅色上衣近照特寫",
+   "title": "Momo Instagram 限動",
+   "body": "TWICE JAPAN 轉發自家貼文，Momo 黑長直髮、酒紅色上衣近照特寫",
    "url": "https://www.instagram.com/stories/jypetwice_japan/4057656092366783952",
    "accountLabel": "TWICE JAPAN OFFICIAL",
    "sourceLabel": "Instagram 限動"
@@ -8641,15 +8675,15 @@
    "id": 471,
    "kind": "ig_story",
    "members": [
-    "sana"
+    "momo"
    ],
    "publishedAt": "2026-12-22T09:04:47.000Z",
    "createdAt": "2026-12-22T09:10:21.449Z",
    "mediaType": "image",
    "likes": 0,
    "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "官方轉發 TWICE JAPAN 貼文，Sana 黑長直髮、酒紅色上衣近照特寫",
+   "title": "Momo Instagram 限動",
+   "body": "官方轉發 TWICE JAPAN 貼文，Momo 黑長直髮、酒紅色上衣近照特寫",
    "url": "https://www.instagram.com/stories/twicetagram/4057655809353048368",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
@@ -8928,24 +8962,6 @@
    "title": "定延 Instagram 限動",
    "body": "定延轉發《新兵》主創上台影片，文字「多虧俞演員，久違的 TWICE 成員團體聚會」",
    "url": "https://www.instagram.com/stories/jy_piece/4057158353380991122",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 443,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon",
-    "jihyo"
-   ],
-   "publishedAt": "2026-12-21T16:36:22.000Z",
-   "createdAt": "2026-12-21T16:41:03.458Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延、志效 Instagram 限動",
-   "body": "定延轉發與志效在磚牆前擁抱的合照",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158331570742363",
    "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
