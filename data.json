@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T06:22:07Z",
+ "syncedAt": "2026-12-22T09:22:07Z",
  "counts": {
-  "updates": 347,
+  "updates": 351,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2488,6 +2488,77 @@
  ],
  "updates": [
   {
+   "id": 474,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T09:05:53.000Z",
+   "createdAt": "2026-12-22T09:24:06.093Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4057656358537373966",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 475,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T09:05:21.000Z",
+   "createdAt": "2026-12-22T09:24:06.093Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4057656092366783952",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 476,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T09:04:47.000Z",
+   "createdAt": "2026-12-22T09:24:06.093Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4057655809353048368",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 477,
+   "kind": "ig_post",
+   "members": [
+    "momo",
+    "misamo",
+    "mina",
+    "sana"
+   ],
+   "publishedAt": "2026-12-22T09:00:02.000Z",
+   "createdAt": "2026-12-22T09:24:06.093Z",
+   "mediaType": "carousel",
+   "likes": 19670,
+   "comments": 77,
+   "title": "Momo、Mina、Sana Instagram 貼文",
+   "body": "Me\n#MISAMO #MOMO",
+   "url": "https://www.instagram.com/p/DhPrpxmn_wC/",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 468,
    "kind": "news",
    "members": [
@@ -2911,7 +2982,7 @@
    "members": [
     "momo"
    ],
-   "publishedAt": "2026-12-21T13:23:14.000Z",
+   "publishedAt": "2026-12-21T13:23:41.000Z",
    "createdAt": "2026-12-21T13:32:50.161Z",
    "mediaType": "video",
    "likes": 0,
@@ -8533,6 +8604,57 @@
  ],
  "stories": [
   {
+   "id": 473,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-22T09:05:53.000Z",
+   "createdAt": "2026-12-22T09:10:21.449Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "TWICE JAPAN 轉發自家貼文，Sana 酒紅色短洋裝配酒紅長靴，側躺全身照",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4057656358537373966",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 472,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-22T09:05:21.000Z",
+   "createdAt": "2026-12-22T09:10:21.449Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "TWICE JAPAN 轉發自家貼文，Sana 黑長直髮、酒紅色上衣近照特寫",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4057656092366783952",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 471,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-22T09:04:47.000Z",
+   "createdAt": "2026-12-22T09:10:21.449Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "官方轉發 TWICE JAPAN 貼文，Sana 黑長直髮、酒紅色上衣近照特寫",
+   "url": "https://www.instagram.com/stories/twicetagram/4057655809353048368",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 470,
    "kind": "ig_story",
    "members": [
@@ -8824,59 +8946,6 @@
    "title": "定延、志效 Instagram 限動",
    "body": "定延轉發與志效在磚牆前擁抱的合照",
    "url": "https://www.instagram.com/stories/jy_piece/4057158331570742363",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 442,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon",
-    "chaeyoung"
-   ],
-   "publishedAt": "2026-12-21T16:36:18.000Z",
-   "createdAt": "2026-12-21T16:41:03.457Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延、彩瑛 Instagram 限動",
-   "body": "定延轉發彩瑛的自拍，彩瑛與定延合照，文字「《新兵》請多看一點~.~ 恭喜我們姐姐出道🩵」",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158291464657290",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 441,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-21T16:36:11.000Z",
-   "createdAt": "2026-12-21T16:41:03.457Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發《新兵》試映台上主創合照，文字「《新兵》超好看！！恭喜演員出道🤍」",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158239455386461",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 440,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon",
-    "jihyo"
-   ],
-   "publishedAt": "2026-12-21T16:36:08.000Z",
-   "createdAt": "2026-12-21T16:41:03.457Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延、志效 Instagram 限動",
-   "body": "定延轉發志效的自拍影片，志效與定延貼臉比愛心合照",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158207620793234",
    "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
