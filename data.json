@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T16:22:07Z",
+ "syncedAt": "2026-12-22T19:22:07Z",
  "counts": {
-  "updates": 362,
+  "updates": 363,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -2731,6 +2731,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 510,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T19:22:12.822Z",
+   "createdAt": "2026-12-22T19:23:00.869Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Gifting Korea to You",
+   "body": "# 將韓國送給你 顯示標籤為 TWICE 的文章 ### [Korea Now] K-Pop 創下紀錄的巡演之年：Billboard 2026 年 10 大票房最高的 K-Pop 巡演排名 Korea Now — Billboard 已為 2026 年 10 大票房最高的 K-pop 巡演排名，而最受矚目的數字比任何單一藝人都更驚人：K-pop 佔全球前 100 大巡演總收入的 11.9%，高於兩年前的 2.8%。... Billboard 的年終 Boxscore 報告首次讓一組韓國藝人登上其不分音樂類型的 Top Tours 排行榜第一名，而其另外公布的 10 大 K-pop 巡演名單，則顯示出 t 之間的差距有多大",
+   "url": "https://www.giftingktoyou.com/search/label/TWICE",
+   "accountLabel": "",
+   "sourceLabel": "www.giftingktoyou.com"
+  },
   {
    "id": 503,
    "kind": "ig_post",
@@ -9038,6 +9055,40 @@
  ],
  "stories": [
   {
+   "id": 509,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-22T19:06:27.000Z",
+   "createdAt": "2026-12-22T19:10:58.638Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延影片限動：紅色毛衣、臉上紅色噴點妝容，化妝師正在上妝",
+   "url": "https://www.instagram.com/stories/jy_piece/4057958640878418757",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 508,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-22T19:06:24.000Z",
+   "createdAt": "2026-12-22T19:10:58.638Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延影片限動：長髮黑色造型、粉色腮紅近照，畫面文字「美貌瘋了啦......」",
+   "url": "https://www.instagram.com/stories/jy_piece/4057958613422511582",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 502,
    "kind": "ig_story",
    "members": [
@@ -9341,40 +9392,6 @@
    "body": "定延轉發自己貼文：黑色上衣、長髮近照（影片限動）",
    "url": "https://www.instagram.com/stories/jy_piece/4057737381762735853",
    "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 478,
-   "kind": "ig_story",
-   "members": [
-    "momo"
-   ],
-   "publishedAt": "2026-12-22T10:00:53.000Z",
-   "createdAt": "2026-12-22T10:09:30.410Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Momo Instagram 限動",
-   "body": "Momo 轉發 TWICE JAPAN MISAMO 貼文：Momo 穿酒紅色短洋裝配酒紅長靴，側躺全身照。",
-   "url": "https://www.instagram.com/stories/momo/4057684046535397000",
-   "accountLabel": "Momo",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 473,
-   "kind": "ig_story",
-   "members": [
-    "momo"
-   ],
-   "publishedAt": "2026-12-22T09:05:53.000Z",
-   "createdAt": "2026-12-22T09:10:21.449Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Momo Instagram 限動",
-   "body": "TWICE JAPAN 轉發自家貼文，Momo 酒紅色短洋裝配酒紅長靴，側躺全身照",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4057656358537373966",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
    "sourceLabel": "Instagram 限動"
   }
  ],
