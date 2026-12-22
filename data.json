@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T02:22:07Z",
+ "syncedAt": "2026-12-22T03:22:07Z",
  "counts": {
-  "updates": 341,
+  "updates": 342,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2487,6 +2487,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 460,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T02:31:53.000Z",
+   "createdAt": "2026-12-22T03:28:15.508Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "演唱會電影《TWICE: THIS IS FOR… YOU》台灣上映日確定：2027 年 2 月 3 日農曆春節，環球影片台灣公開台灣版海報",
+   "body": "環球影片台灣官方 Instagram 2026 年 12 月 22 日 10:31（台北時間）公開《TWICE: THIS IS FOR… YOU》台灣版電影海報，海報與文案寫明「2月3日 農曆春節 戲院見」，正式預告即將公開。台灣上映日 2027 年 2 月 3 日，比全球上映的 2 月 5 日早兩天；先前粉絲包場網站標示的台灣日期至此獲官方確認。全球門票 1 月 5 日開賣（Live Nation 海報 #431）。",
+   "url": "https://www.instagram.com/p/DhO_JcaTQKL/",
+   "accountLabel": "",
+   "sourceLabel": "環球影片台灣 Instagram"
+  },
   {
    "id": 459,
    "kind": "news",
