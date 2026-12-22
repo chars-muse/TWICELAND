@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T05:22:07Z",
+ "syncedAt": "2026-12-22T06:22:07Z",
  "counts": {
-  "updates": 343,
+  "updates": 347,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2487,6 +2487,74 @@
   }
  ],
  "updates": [
+  {
+   "id": 468,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T06:23:00.000Z",
+   "createdAt": "2026-12-22T06:24:49.134Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "ONCE JAPAN 公告：利用規約修訂，新增「動画特典」相關規定（12 月 22 日生效）",
+   "body": "TWICE OFFICIAL FANCLUB ONCE JAPAN 2026 年 12 月 22 日公告修訂利用規約，修訂日為同日。原因是服務內影片內容的使用方式部分變更；主要修訂內容：新增「動画特典」（影片特典）的定義（第 3 條），以及新增影片特典的使用與觀看權限啟用相關規定（第 4 條）。修訂後規約可於公告頁連結確認。",
+   "url": "https://oncejapan.com/news/detail/2074",
+   "accountLabel": "",
+   "sourceLabel": "ONCE JAPAN"
+  },
+  {
+   "id": 466,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T06:22:12.456Z",
+   "createdAt": "2026-12-22T06:23:39.743Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE演唱會電影《This is For ... You》將於2027年2月上映",
+   "body": "# TWICE演唱會電影《This is For ... You》將於2027年2月上映 ## TWICE將於2月10日推出演唱會電影 TWICE的演唱會電影《This is For… You》收錄其在倫敦O2體育館的演出與獨家幕後花絮，將於2月10日在韓國戲院上映。 ... JYP ENTERTAINMENT 據所屬經紀公司JYP娛樂週二表示，女子團體TWICE將於明年2月10日在韓國戲院推出演唱會電影《This is For… You》。該片取材自團體6月在倫敦O2體育館舉行的演唱會，該場演出為其第六次世界巡迴演唱會《This is For》的一部分，該巡演橫跨44座城市，遍及18",
+   "url": "https://www.koreajoongangdaily.com/entertainment/twice-to-release-concert-film-on-feb-10/13035035",
+   "accountLabel": "",
+   "sourceLabel": "www.koreajoongangdaily.com"
+  },
+  {
+   "id": 467,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T06:22:12.453Z",
+   "createdAt": "2026-12-22T06:23:39.743Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE在Billboard「Top Tours 2026」榜單中排名第11名，並創下Oricon紀錄",
+   "body": "TWICE在Billboard「Top Tours 2026」榜單中排名第11名，並創下Oricon紀錄 | MovieForest News 作為年終巡演榜單上唯一的K-pop女子團體，66場演出共吸引120萬名粉絲，東京國立競技場現場演出作品同時登上Oricon榜首 TWICE鞏固了其全球頂尖巡演藝人之一的地位，為2026年畫下句點。其第六次世界巡迴演唱會「THIS IS FOR」在Billboard年終「Top Tours 2026」榜單中排名第11名，使TWICE成為唯一進入該全球榜單的K-pop女子團體。 ... ## 66場演出吸引120萬名粉絲與東京體育場里程碑 根據Billboard的統計期間，自2025年10月至",
+   "url": "https://movieforest.co.kr/en/kpop/12945/",
+   "accountLabel": "",
+   "sourceLabel": "movieforest.co.kr"
+  },
+  {
+   "id": 469,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-22T06:12:09.000Z",
+   "createdAt": "2026-12-22T06:25:31.588Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "2027 <Show! 音樂中心> in JAPAN\nMC 娜璉 娜璉",
+   "url": "https://www.instagram.com/stories/twicetagram/4057568920201661291",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 463,
    "kind": "news",
@@ -8465,6 +8533,57 @@
  ],
  "stories": [
   {
+   "id": 470,
+   "kind": "ig_story",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-22T06:12:09.000Z",
+   "createdAt": "2026-12-22T06:25:37.085Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 限動",
+   "body": "2027《Show! 音樂中心》in JAPAN\nMC 娜璉 娜璉",
+   "url": "https://www.instagram.com/stories/twicetagram/4057568920201661291",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 465,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-22T06:04:56.000Z",
+   "createdAt": "2026-12-22T06:11:27.841Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發《新兵》試映全體主創在台上敬禮合照，畫面文字「신병 더 무비💚 定延 사랑합니다🫡」（新兵電影、我愛你們）",
+   "url": "https://www.instagram.com/stories/jy_piece/4057565288873973736",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 464,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-22T06:04:52.000Z",
+   "createdAt": "2026-12-22T06:11:27.841Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發《新兵》試映台上自己拿麥克風發言的影片，畫面標 定延＋綠愛心，背景是 CGV 銀幕，旁邊主創拍手",
+   "url": "https://www.instagram.com/stories/jy_piece/4057565257853032176",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 462,
    "kind": "ig_story",
    "members": [
@@ -8758,57 +8877,6 @@
    "title": "定延、志效 Instagram 限動",
    "body": "定延轉發志效的自拍影片，志效與定延貼臉比愛心合照",
    "url": "https://www.instagram.com/stories/jy_piece/4057158207620793234",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 439,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-21T16:36:04.000Z",
-   "createdAt": "2026-12-21T16:41:03.457Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發台下拍的台上定延，文字「有趣、好笑、感動，還有一點點可怕❤️❤️❤️《新兵》請多多喜愛💚」",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158178562525009",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 438,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-21T16:35:55.000Z",
-   "createdAt": "2026-12-21T16:41:03.457Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發 Studio Genie《新兵》背板敬禮全身照",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158096874158811",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 437,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-21T16:35:50.000Z",
-   "createdAt": "2026-12-21T16:41:03.457Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發 DAZED Korea「ONE ROLL with JEONGYEON」畫報影片",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158051567436423",
    "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
