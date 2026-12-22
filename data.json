@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-21T20:22:07Z",
+ "syncedAt": "2026-12-22T02:22:07Z",
  "counts": {
-  "updates": 340,
+  "updates": 341,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2487,6 +2487,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 459,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-22T02:22:13.037Z",
+   "createdAt": "2026-12-22T02:22:38.543Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 倫敦 O2 演唱會如今已製成 107 分鐘 IMAX 電影——門票將於 1 月 5 日開賣",
+   "body": "# TWICE 倫敦 O2 演唱會如今已製成 107 分鐘 IMAX 電影——門票將於 1 月 5 日開賣 | Star Dailyarchive 2026 年 12 月 22 日星期二 K-POP /2026 年 12 月 20 日 TWICE: THIS IS FOR… YOU 將團體 2026 年 6 月在倫敦 O2 Arena 的兩場演出，製作成一部 107 分鐘的演唱會電影，收錄幕後花絮與成員全新訪談。由 Paul Dugdale 與 Hannah Lux Davis 執導，將於 2027 年 2 月 5 日在全球上映，包括 IMAX 版本——門票 1 月 5 日開賣，韓國則晚五天。Star Dailyarchive 編輯部 | 閱讀時間 6 分鐘 ... 如今，這個九人團體即將展現從內部看是什麼模樣",
+   "url": "https://star.dailyarchive.co.kr/posts/twice-this-is-for-you-concert-film-teaser-imax-february-2027",
+   "accountLabel": "",
+   "sourceLabel": "star.dailyarchive.co.kr"
+  },
   {
    "id": 456,
    "kind": "ig_post",
