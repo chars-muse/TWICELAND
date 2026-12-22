@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T10:22:07Z",
+ "syncedAt": "2026-12-22T12:22:07Z",
  "counts": {
-  "updates": 352,
+  "updates": 354,
   "photos": 159,
   "stories": 20,
   "schedules": 32
@@ -2487,6 +2487,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 482,
+   "kind": "news",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-22T11:30:07.000Z",
+   "createdAt": "2026-12-22T12:25:42.495Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 IG 15 張輪播：🫡《新兵》首映幕後與慶祝照",
+   "body": "定延 2026 年 12 月 22 日 19:30（台北時間）於 Instagram 發布 15 張照片輪播，文案只有「🫡」，配樂 Echoes of Youth。照片為演員出道《新兵》電影首映相關幕後與造型照：黑色上衣近照、淺藍襯衫幕後、沙發造型、捧草莓蛋糕慶祝，以及首映記者會拿麥克風畫面。",
+   "url": "https://www.instagram.com/p/DhP8vzCH44H/",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 479,
    "kind": "ig_post",
@@ -8460,6 +8477,24 @@
    "sourceLabel": "www.allkpop.com"
   },
   {
+   "id": 481,
+   "kind": "news",
+   "members": [
+    "nayeon",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-01T00:00:00.000Z",
+   "createdAt": "2026-12-22T12:23:11.475Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 演唱會電影 'This Is For... You' 在2月電影院上映前公開正式海報",
+   "body": "# TWICE 演唱會電影 'This Is For... You' 在2月電影院上映前公開正式海報 | allkpop News · December 22, 2026 TWICE 演唱會電影 'TWICE: THIS IS FOR... YOU' 已於2月電影院上映前公開正式海報。12月21日（當地時間），透過旗下活動電影部門 Crosswalk 負責該片北美發行的 Bleecker Street 分享了正式海報，並宣布該片將自2月5日起僅在電影院上映。海報呈現了 TWICE 9名成員全員，包括 **娜璉**、**定延**、",
+   "url": "https://www.allkpop.com/article/2026/12/twices-concert-film-this-is-for-you-reveals-official-poster-ahead-of-february-theater-release",
+   "accountLabel": "",
+   "sourceLabel": "www.allkpop.com"
+  },
+  {
    "id": 60,
    "kind": "ig_post",
    "members": [
@@ -8620,6 +8655,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 480,
+   "kind": "ig_story",
+   "members": [
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-22T11:46:51.000Z",
+   "createdAt": "2026-12-22T11:54:10.819Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "定延 Instagram 限動",
+   "body": "定延轉發自己貼文：黑色上衣、長髮近照（影片限動）",
+   "url": "https://www.instagram.com/stories/jy_piece/4057737381762735853",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 478,
    "kind": "ig_story",
@@ -8945,23 +8997,6 @@
    "title": "定延 Instagram 限動",
    "body": "定延轉發對台上比愛心的影片，文字「💚💚💚💚愛你💚💚💚💚」",
    "url": "https://www.instagram.com/stories/jy_piece/4057158374990050579",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 444,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-21T16:36:25.000Z",
-   "createdAt": "2026-12-21T16:41:03.458Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發《新兵》主創上台影片，文字「多虧俞演員，久違的 TWICE 成員團體聚會」",
-   "url": "https://www.instagram.com/stories/jy_piece/4057158353380991122",
    "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
