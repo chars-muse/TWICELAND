@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-22T22:22:07Z",
+ "syncedAt": "2026-12-23T01:22:07Z",
  "counts": {
-  "updates": 364,
+  "updates": 366,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -2731,6 +2731,40 @@
   }
  ],
  "updates": [
+  {
+   "id": 513,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T00:55:23.000Z",
+   "createdAt": "2026-12-23T01:24:20.938Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/m.by__sana/4058134265014379705",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 514,
+   "kind": "ig_post",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T00:54:48.000Z",
+   "createdAt": "2026-12-23T01:24:20.938Z",
+   "mediaType": "carousel",
+   "likes": 75953,
+   "comments": 669,
+   "title": "Sana Instagram 貼文",
+   "body": "💐💐💐",
+   "url": "https://www.instagram.com/p/DhRY1YyGD4H/",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 510,
    "kind": "news",
@@ -9072,6 +9106,23 @@
  ],
  "stories": [
   {
+   "id": 512,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T00:55:23.000Z",
+   "createdAt": "2026-12-23T01:10:10.861Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "Sana 轉發自己新貼文「💐💐💐」：白色長袖上衣、背黑色包包，在街邊回頭看鏡頭（影片限動）",
+   "url": "https://www.instagram.com/stories/m.by__sana/4058134265014379705",
+   "accountLabel": "Sana",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 509,
    "kind": "ig_story",
    "members": [
@@ -9392,23 +9443,6 @@
    "body": "官方轉發 W Korea 貼文：Sana 穿 alo 米白針織套裝，W Korea「Winter Atelier」冬季畫報。",
    "url": "https://www.instagram.com/stories/twicetagram/4057794312653216154",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 480,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-22T11:46:51.000Z",
-   "createdAt": "2026-12-22T11:54:10.819Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延轉發自己貼文：黑色上衣、長髮近照（影片限動）",
-   "url": "https://www.instagram.com/stories/jy_piece/4057737381762735853",
-   "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
  ],
