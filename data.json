@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-23T16:22:07Z",
+ "syncedAt": "2026-12-23T19:22:07Z",
  "counts": {
   "updates": 388,
   "photos": 184,
-  "stories": 8,
+  "stories": 6,
   "schedules": 32
  },
  "sheets": [],
@@ -9734,40 +9734,6 @@
    "body": "Sana 轉發自己新貼文「💐💐💐」：白色長袖上衣、背黑色包包，在街邊回頭看鏡頭（影片限動）",
    "url": "https://www.instagram.com/stories/m.by__sana/4058134265014379705",
    "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 509,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-22T19:06:27.000Z",
-   "createdAt": "2026-12-22T19:10:58.638Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延影片限動：紅色毛衣、臉上紅色噴點妝容，化妝師正在上妝",
-   "url": "https://www.instagram.com/stories/jy_piece/4057958640878418757",
-   "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 508,
-   "kind": "ig_story",
-   "members": [
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-22T19:06:24.000Z",
-   "createdAt": "2026-12-22T19:10:58.638Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "定延 Instagram 限動",
-   "body": "定延影片限動：長髮黑色造型、粉色腮紅近照，畫面文字「美貌瘋了啦......」",
-   "url": "https://www.instagram.com/stories/jy_piece/4057958613422511582",
-   "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
  ],
