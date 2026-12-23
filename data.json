@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-23T06:22:07Z",
+ "syncedAt": "2026-12-23T08:22:07Z",
  "counts": {
-  "updates": 375,
+  "updates": 376,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -2731,6 +2731,24 @@
   }
  ],
  "updates": [
+  {
+   "id": 525,
+   "kind": "ig_post",
+   "members": [
+    "momo",
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T08:02:35.000Z",
+   "createdAt": "2026-12-23T08:24:42.181Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、Sana Instagram 貼文",
+   "body": "我第一次看到這麼好笑的前世體驗 | Momo&Sana的前世體驗🔮\n我從沒看過這麼好笑的前世回溯 | Momo&Sana前世回溯🔮 #TWICE #트와이스\n#MOMO #모모 #SANA #사나",
+   "url": "https://www.instagram.com/stories/twicetagram/4058349276970565212",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 513,
    "kind": "ig_post",
@@ -9259,6 +9277,24 @@
  ],
  "stories": [
   {
+   "id": 524,
+   "kind": "ig_story",
+   "members": [
+    "momo",
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T08:02:35.000Z",
+   "createdAt": "2026-12-23T08:10:41.835Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、Sana Instagram 限動",
+   "body": "官方限動宣傳 Momo 與 Sana 前世體驗 YouTube 影片「我從沒看過這麼好笑的前世體驗 | Momo & Sana 的前世體驗🔮」，兩人閉眼躺在椅子上，附 YouTube 連結貼紙",
+   "url": "https://www.instagram.com/stories/twicetagram/4058349276970565212",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 512,
    "kind": "ig_story",
    "members": [
@@ -9579,23 +9615,6 @@
    "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 1 張：米白針織短套裝",
    "url": "https://www.instagram.com/stories/m.by__sana/4057865082150179166",
    "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 483,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-22T13:39:58.000Z",
-   "createdAt": "2026-12-22T13:54:58.184Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "官方轉發 W Korea 貼文：Sana 穿 alo 米白針織套裝，W Korea「Winter Atelier」冬季畫報。",
-   "url": "https://www.instagram.com/stories/twicetagram/4057794312653216154",
-   "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
   }
  ],
