@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-23T09:22:07Z",
+ "syncedAt": "2026-12-23T10:22:07Z",
  "counts": {
-  "updates": 381,
+  "updates": 384,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -2732,6 +2732,23 @@
  ],
  "updates": [
   {
+   "id": 533,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-23T10:11:39.000Z",
+   "createdAt": "2026-12-23T10:23:33.147Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4058414243761533514",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 527,
    "kind": "ig_post",
    "members": [
@@ -2837,6 +2854,26 @@
    "url": "https://www.youtube.com/watch?v=qFOH5Y8kaJI",
    "accountLabel": "",
    "sourceLabel": "TWICE 官方 YouTube"
+  },
+  {
+   "id": 535,
+   "kind": "news",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-23T05:41:00.000Z",
+   "createdAt": "2026-12-23T10:24:21.206Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "MISAMO 高雄櫻花季優先購：超級搖滾 VIP、超級搖滾、搖滾 AB 與漫遊區已完售",
+   "body": "2027 時代櫻花季 MISAMO 3 月 13 日高雄場，中信 uniopen 聯名卡優先購 2026 年 12 月 23 日中午 12 點至 23:59 進行中。CTWANT 12 月 23 日 16:11 報導：優先購開跑後反應熱烈，超級搖滾 VIP 區、超級搖滾區、搖滾 AB 區及搖滾漫遊區已全數完售。實際剩餘票區（一般區等）以 ibon 售票系統當下顯示為準。12 月 24 日中午 12 點 ibon 一般售票（線上與機台皆可）。票價與福利已於 #463／#486 公布。來源：CTWANT（實際開啟核對）。",
+   "url": "https://www.ctwant.com/article/512735/",
+   "accountLabel": "",
+   "sourceLabel": "CTWANT"
   },
   {
    "id": 513,
@@ -9347,6 +9384,23 @@
    "createdAt": "2026-12-12T23:22:59.176Z"
   },
   {
+   "id": 534,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-13T13:05:37.000Z",
+   "createdAt": "2026-12-23T10:23:33.148Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "娜璉單曲《NA-sty》搶先預覽 ➮ 發行\n2026.11.20 FRI 2PM KST/0AM ET\n#TWICE #트와이스 #NAYEON #나연\n#NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4039510845113446176",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 11,
    "kind": "news",
    "members": [
@@ -9377,9 +9431,29 @@
    "likes": 0,
    "comments": 0,
    "title": "TWICE Instagram 限動",
-   "body": "",
+   "body": "TWICE JAPAN 官方限動轉發自家 MISAMO Reel「Made Singular Me」：Mina、Sana、Momo 穿酒紅色無袖洋裝坐在白色圓桌前，桌上放紅色復古電話，來源 Reel DhSQdGVhwiR",
    "url": "https://www.instagram.com/stories/jypetwice_japan/4058388522006506676",
    "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 532,
+   "kind": "ig_story",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-23T09:09:08.000Z",
+   "createdAt": "2026-12-23T09:29:58.050Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、Sana、Mina Instagram 限動",
+   "body": "官方限動轉發 TWICE JAPAN MISAMO Reel「Made Singular Me」：Mina、Sana、Momo 穿酒紅色無袖洋裝坐在白色圓桌前，桌上放紅色復古電話，來源 Reel DhSQdGVhwiR",
+   "url": "https://www.instagram.com/stories/twicetagram/4058382770216004465",
+   "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
   },
   {
@@ -9686,23 +9760,6 @@
    "title": "Sana Instagram 限動",
    "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 3 張：米色圖案連身服跪坐戴毛帽",
    "url": "https://www.instagram.com/stories/m.by__sana/4057865163069630244",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 488,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-22T16:00:39.000Z",
-   "createdAt": "2026-12-22T16:09:52.202Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 2 張：黑白圖案針織毛衣配短褲",
-   "url": "https://www.instagram.com/stories/m.by__sana/4057865120564510529",
    "accountLabel": "Sana",
    "sourceLabel": "Instagram 限動"
   }
