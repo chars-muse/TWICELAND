@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T10:22:07Z",
+ "syncedAt": "2026-12-23T11:22:07Z",
  "counts": {
   "updates": 384,
   "photos": 175,
@@ -9420,6 +9420,23 @@
  ],
  "stories": [
   {
+   "id": 536,
+   "kind": "ig_story",
+   "members": [
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T10:11:39.000Z",
+   "createdAt": "2026-12-23T10:29:01.170Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Sana Instagram 限動",
+   "body": "官方限動轉發 W Korea Reel：Sana 與 Alo Winter Atelier Collection 假日 fashion film（來源 Reel DhSXQHHBVSa）",
+   "url": "https://www.instagram.com/stories/twicetagram/4058414243761533514",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 531,
    "kind": "ig_story",
    "members": [
@@ -9743,23 +9760,6 @@
    "title": "Sana Instagram 限動",
    "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 4 張：米色毛衣配白色緊身褲與雪靴",
    "url": "https://www.instagram.com/stories/m.by__sana/4057865199903076652",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 489,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-22T16:00:44.000Z",
-   "createdAt": "2026-12-22T16:09:52.202Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 3 張：米色圖案連身服跪坐戴毛帽",
-   "url": "https://www.instagram.com/stories/m.by__sana/4057865163069630244",
    "accountLabel": "Sana",
    "sourceLabel": "Instagram 限動"
   }
