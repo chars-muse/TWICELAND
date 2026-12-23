@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-23T05:22:07Z",
+ "syncedAt": "2026-12-23T06:22:07Z",
  "counts": {
-  "updates": 366,
+  "updates": 375,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -9053,6 +9053,74 @@
    "sourceLabel": "Instagram"
   },
   {
+   "id": 515,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-29T04:00:04.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "video",
+   "likes": 187587,
+   "comments": 415,
+   "title": "娜璉 Instagram 貼文",
+   "body": "Oh, BOY 🩵\n🖥️收聽 NA-sty🖥️\n#TWICE #NAYEON #나연\n#NA_sty #BOY",
+   "url": "https://www.instagram.com/reel/DgT6_wyB34G/",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 516,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-11-20T05:05:01.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4034342311684519820",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 517,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-20T05:02:10.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "娜璉 “BABY ANGEL” M/V 現已公開 🖥️收聽 [NA-sty]🖥️\n#TWICE #트와이스 #NAYEON #나연\n#NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4034341007314902757",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 518,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-19T13:04:10.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "娜璉 “BABY ANGEL” M/V 預告片 2 ➮ 公開\n2026.11.20 FRI 2PM KST/0AM ET #TWICE #트와이스 #NAYEON #나연\n#NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4033858729770374545",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 206,
    "kind": "news",
    "members": [
@@ -9068,6 +9136,91 @@
    "url": "https://biz.chosun.com/en/en-entertainment/2026/11/18/PL5OWTDX7FHMPG5ZVDAVA4WFOQ/",
    "accountLabel": "",
    "sourceLabel": "biz.chosun.com"
+  },
+  {
+   "id": 519,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-11-17T13:04:43.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4032409424027093867",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 520,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-17T13:04:01.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "娜璉 “BABY ANGEL” M/V 預告片 1 ➮ 公開\n2026.11.20 FRI 2PM KST/0AM ET\n#TWICE #트와이스 #NAYEON #나연\n#NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4032409098557495383",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 521,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-15T13:00:04.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4030957531936894394",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 522,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-14T13:01:32.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty  #BABY_ANGEL\n#SpotifyListeningParty Spotify 韓國",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4030233492146744419",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 523,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-11-14T13:00:01.000Z",
+   "createdAt": "2026-12-23T05:25:48.980Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty  #BABY_ANGEL\n#SpotifyListeningParty Spotify 韓國",
+   "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4030232729135840450",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
   },
   {
    "id": 153,
