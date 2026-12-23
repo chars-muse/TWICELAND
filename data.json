@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T11:22:07Z",
+ "syncedAt": "2026-12-23T12:22:07Z",
  "counts": {
   "updates": 384,
   "photos": 175,
@@ -9420,6 +9420,24 @@
  ],
  "stories": [
   {
+   "id": 537,
+   "kind": "ig_story",
+   "members": [
+    "jihyo",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-23T11:41:47.000Z",
+   "createdAt": "2026-12-23T11:54:11.693Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效、定延 Instagram 限動",
+   "body": "志效轉發自己新貼文：去參加定延電影《新兵》出道試映會，與定延貼臉擁抱合照，祝賀定延演員出道，請大家多多觀看《新兵》",
+   "url": "https://www.instagram.com/stories/_zyozyo/4058459602507757232",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 536,
    "kind": "ig_story",
    "members": [
@@ -9743,23 +9761,6 @@
    "title": "Sana Instagram 限動",
    "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 5 張：黑色拉鍊外套配短褲",
    "url": "https://www.instagram.com/stories/m.by__sana/4057865238190472973",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 490,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-22T16:00:48.000Z",
-   "createdAt": "2026-12-22T16:09:52.202Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 4 張：米色毛衣配白色緊身褲與雪靴",
-   "url": "https://www.instagram.com/stories/m.by__sana/4057865199903076652",
    "accountLabel": "Sana",
    "sourceLabel": "Instagram 限動"
   }
