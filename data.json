@@ -1,7 +1,7 @@
 {
  "syncedAt": "2026-12-23T12:22:07Z",
  "counts": {
-  "updates": 384,
+  "updates": 387,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -2731,6 +2731,59 @@
   }
  ],
  "updates": [
+  {
+   "id": 539,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-23T11:41:47.000Z",
+   "createdAt": "2026-12-23T12:27:09.356Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/_zyozyo/4058459602507757232",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 538,
+   "kind": "news",
+   "members": [
+    "jihyo",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-23T11:40:33.000Z",
+   "createdAt": "2026-12-23T12:25:40.244Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 IG 11 項輪播：去定延電影《新兵》出道試映會應援",
+   "body": "志效 2026 年 12 月 23 日 19:40（台北時間）於 Instagram 發布 11 項照片／影片輪播，記錄她去參加定延電影《新兵：軍醫院鬧鬼》演員出道試映會：電梯與樓梯間穿搭照、舞台照，以及與定延貼臉擁抱的合照。文案祝賀定延演員出道，請大家多多觀看《新兵》（12 月 30 日上映）。她 19:41 另以限動轉發自己這則貼文。",
+   "url": "https://www.instagram.com/p/DhSivAsmR1q/",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 540,
+   "kind": "ig_post",
+   "members": [
+    "jihyo",
+    "jeongyeon"
+   ],
+   "publishedAt": "2026-12-23T11:40:33.000Z",
+   "createdAt": "2026-12-23T12:27:09.356Z",
+   "mediaType": "carousel",
+   "likes": 96922,
+   "comments": 549,
+   "title": "志效、定延 Instagram 貼文",
+   "body": "我\n去了哪裡呢\n要說我去哪裡的話呀\n就是就是\n世界上最美麗的演員\n孔昇延姐姐的妹妹俞定延的出道試映會🩵\n俞演員出道的祝賀啵啵\n被我收下啦\n嘿嘿\n愛你🩵🩵🩵🩵出道恭喜🩵🩵🩵🩵🩵🩵\n🩵請大家多多支持電影《新兵》🩵\n你最漂亮♥️",
+   "url": "https://www.instagram.com/p/DhSivAsmR1q/",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 533,
    "kind": "ig_post",
