@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-23T08:22:07Z",
+ "syncedAt": "2026-12-23T09:22:07Z",
  "counts": {
-  "updates": 376,
+  "updates": 381,
   "photos": 175,
   "stories": 20,
   "schedules": 32
@@ -2732,6 +2732,77 @@
  ],
  "updates": [
   {
+   "id": 527,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-23T09:20:33.000Z",
+   "createdAt": "2026-12-23T09:24:16.171Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4058388522006506676",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 528,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-23T09:09:08.000Z",
+   "createdAt": "2026-12-23T09:24:16.171Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4058382770216004465",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 529,
+   "kind": "ig_post",
+   "members": [
+    "misamo",
+    "momo",
+    "sana",
+    "mina"
+   ],
+   "publishedAt": "2026-12-23T09:00:07.000Z",
+   "createdAt": "2026-12-23T09:24:16.171Z",
+   "mediaType": "video",
+   "likes": 17075,
+   "comments": 77,
+   "title": "MISAMO 日本官方粉絲俱樂部 2026.12.24 預告：Made Singular Me Reel",
+   "body": "Made Singular Me\n#MISAMO",
+   "url": "https://www.instagram.com/reel/DhSQdGVhwiR/",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 530,
+   "kind": "ig_post",
+   "members": [
+    "momo"
+   ],
+   "publishedAt": "2026-12-23T09:00:02.000Z",
+   "createdAt": "2026-12-23T09:24:16.171Z",
+   "mediaType": "carousel",
+   "likes": 63829,
+   "comments": 273,
+   "title": "Momo IG 3 張輪播：TASAKI 銀座本店假日活動宣傳",
+   "body": "Momo 2026 年 12 月 23 日 17:00（台北時間）於 Instagram 發布 3 張照片輪播，宣傳 TASAKI 銀座本店假日活動：地下一樓有特別影片製作過程展示，櫥窗以可愛的海中世界為主題。文案標記 #TASAKI #PR #JAPAN，配樂 Aaliyah〈It's Whatever〉。",
+   "url": "https://www.instagram.com/p/DhSQZB8kuwr/",
+   "accountLabel": "Momo",
+   "sourceLabel": "Instagram"
+  },
+  {
    "id": 525,
    "kind": "ig_post",
    "members": [
@@ -2748,6 +2819,24 @@
    "url": "https://www.instagram.com/stories/twicetagram/4058349276970565212",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
+  },
+  {
+   "id": 526,
+   "kind": "news",
+   "members": [
+    "momo",
+    "sana"
+   ],
+   "publishedAt": "2026-12-23T08:02:35.000Z",
+   "createdAt": "2026-12-23T08:34:32.659Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo 與 Sana 前世體驗影片上架 TWICE 官方 YouTube",
+   "body": "TWICE 官方 YouTube 新影片「I've never seen a past life regression this funny before | MOMO&SANA's Past Life Regression🔮」（我第一次看到這麼好笑的前世體驗 | Momo&Sana 的前世體驗），2026 年 12 月 23 日 16:02（台北時間）官方 Instagram 限動宣傳，附 YouTube 連結貼紙，兩人閉眼躺在椅子上做前世體驗。",
+   "url": "https://www.youtube.com/watch?v=qFOH5Y8kaJI",
+   "accountLabel": "",
+   "sourceLabel": "TWICE 官方 YouTube"
   },
   {
    "id": 513,
@@ -9277,6 +9366,23 @@
  ],
  "stories": [
   {
+   "id": 531,
+   "kind": "ig_story",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-23T09:20:33.000Z",
+   "createdAt": "2026-12-23T09:24:16.171Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 限動",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4058388522006506676",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 524,
    "kind": "ig_story",
    "members": [
@@ -9597,23 +9703,6 @@
    "title": "Sana Instagram 限動",
    "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 2 張：黑白圖案針織毛衣配短褲",
    "url": "https://www.instagram.com/stories/m.by__sana/4057865120564510529",
-   "accountLabel": "Sana",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 487,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-22T16:00:34.000Z",
-   "createdAt": "2026-12-22T16:09:52.202Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發 W Korea alo Winter Atelier 畫報第 1 張：米白針織短套裝",
-   "url": "https://www.instagram.com/stories/m.by__sana/4057865082150179166",
    "accountLabel": "Sana",
    "sourceLabel": "Instagram 限動"
   }
