@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-24T13:22:07Z",
+ "syncedAt": "2026-12-24T14:22:07Z",
  "counts": {
-  "updates": 410,
+  "updates": 412,
   "photos": 191,
   "stories": 13,
   "schedules": 36
@@ -2978,6 +2978,40 @@
   }
  ],
  "updates": [
+  {
+   "id": 578,
+   "kind": "news",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T14:18:19.000Z",
+   "createdAt": "2026-12-24T14:24:26.803Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 IG 19 張輪播：平安夜下班，年末迷你抽獎與舞台造型候補照",
+   "body": "娜璉 2026-12-24 22:18 台北在個人 IG 發布 19 張照片輪播，配樂 DYLN〈Sexy Little Christmas〉。文案寫年末紀念迷你抽獎、舞台髮型候補 1（最後沒用）、配件候補 1 後來換掉，並說平安夜下班了。照片含 SBS 歌謠大戰後台聖誕造型、鏡子自拍、美甲與 PHOTOGRAY 四格照。",
+   "url": "https://www.instagram.com/p/DhVZlawmB-6/",
+   "accountLabel": "",
+   "sourceLabel": "娜璉 Instagram"
+  },
+  {
+   "id": 579,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T14:18:19.000Z",
+   "createdAt": "2026-12-24T14:25:00.181Z",
+   "mediaType": "carousel",
+   "likes": 19027,
+   "comments": 148,
+   "title": "娜璉 Instagram 貼文",
+   "body": "♥️♥️♥️\n嘻嘻\n♥️看什麼啦♥️\n🎁年末紀念迷你幸運抽獎🎁\n🎄\n舞台髮型候選1\n但沒有做喔🩷\n2027年會順順利利的人\n和我🩵\n🤎🦌🦌🤎\n飾品候選 1\n換了啦🍑\n平安夜下班啦~😴💤",
+   "url": "https://www.instagram.com/p/DhVZlawmB-6/",
+   "accountLabel": "娜璉",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 577,
    "kind": "ig_post",
