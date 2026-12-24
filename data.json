@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-24T08:22:07Z",
+ "syncedAt": "2026-12-24T09:22:07Z",
  "counts": {
   "updates": 397,
   "photos": 184,
@@ -9785,6 +9785,46 @@
  ],
  "stories": [
   {
+   "id": 554,
+   "kind": "ig_story",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-24T09:04:36.000Z",
+   "createdAt": "2026-12-24T09:15:10.003Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、Sana、Mina Instagram 限動",
+   "body": "MISAMO 日本官方粉絲俱樂部開幕、2027 年巡演決定，轉發貼文第二張照片（Momo、Sana、Mina 近照）",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4059105266761357720",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 553,
+   "kind": "ig_story",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-24T09:04:09.000Z",
+   "createdAt": "2026-12-24T09:15:10.003Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、Sana、Mina Instagram 限動",
+   "body": "MISAMO 日本官方粉絲俱樂部開幕、2027 年巡演決定，轉發貼文照片（Mina、Sana、Momo 酒紅色宣傳照）",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4059105042156409827",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 551,
    "kind": "ig_story",
    "members": [
@@ -9850,43 +9890,6 @@
    "title": "Sana Instagram 限動",
    "body": "官方限動轉發 W Korea Reel：Sana 與 Alo Winter Atelier Collection 假日 fashion film（來源 Reel DhSXQHHBVSa）",
    "url": "https://www.instagram.com/stories/twicetagram/4058414243761533514",
-   "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 531,
-   "kind": "ig_story",
-   "members": [
-    "twice"
-   ],
-   "publishedAt": "2026-12-23T09:20:33.000Z",
-   "createdAt": "2026-12-23T09:24:16.171Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "TWICE Instagram 限動",
-   "body": "TWICE JAPAN 官方限動轉發自家 MISAMO Reel「Made Singular Me」：Mina、Sana、Momo 穿酒紅色無袖洋裝坐在白色圓桌前，桌上放紅色復古電話，來源 Reel DhSQdGVhwiR",
-   "url": "https://www.instagram.com/stories/jypetwice_japan/4058388522006506676",
-   "accountLabel": "TWICE JAPAN OFFICIAL",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 532,
-   "kind": "ig_story",
-   "members": [
-    "momo",
-    "sana",
-    "mina",
-    "misamo"
-   ],
-   "publishedAt": "2026-12-23T09:09:08.000Z",
-   "createdAt": "2026-12-23T09:29:58.050Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "Momo、Sana、Mina Instagram 限動",
-   "body": "官方限動轉發 TWICE JAPAN MISAMO Reel「Made Singular Me」：Mina、Sana、Momo 穿酒紅色無袖洋裝坐在白色圓桌前，桌上放紅色復古電話，來源 Reel DhSQdGVhwiR",
-   "url": "https://www.instagram.com/stories/twicetagram/4058382770216004465",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
   }
