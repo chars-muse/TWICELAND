@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-24T06:22:07Z",
+ "syncedAt": "2026-12-24T07:22:07Z",
  "counts": {
-  "updates": 395,
+  "updates": 397,
   "photos": 184,
-  "stories": 6,
+  "stories": 7,
   "schedules": 32
  },
  "sheets": [],
@@ -2871,6 +2871,40 @@
   }
  ],
  "updates": [
+  {
+   "id": 552,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-24T06:38:18.000Z",
+   "createdAt": "2026-12-24T07:24:01.786Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4059031630420617874",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 550,
+   "kind": "news",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T04:59:59.000Z",
+   "createdAt": "2026-12-24T06:29:08.167Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina「WHEN MINA IS THE VILLAIN」TikTok 官方版",
+   "body": "TWICE TikTok 官方 2026-12-24 12:59 台北發布 Mina 影片「WHEN MINA IS THE VILLAIN🐧」，播放數約 29.7 萬（巡邏當下）。與官方 IG Reel DhUZyqvBfxL 為同一支影片，IG 版已同步通知。",
+   "url": "",
+   "accountLabel": "",
+   "sourceLabel": "TikTok 官方"
+  },
   {
    "id": 549,
    "kind": "news",
@@ -9750,6 +9784,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 551,
+   "kind": "ig_story",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T06:38:18.000Z",
+   "createdAt": "2026-12-24T06:47:10.111Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 限動",
+   "body": "官方轉發 fastpaper × SBS 歌謠大戰 30th 的娜璉 Reel：米白露肩緞面洋裝、手持歌謠大戰小卡對鏡頭揮手說話，舞台稍後 15:30（韓國 16:30）登場。來源 Reel DhUg0BIOXGQ",
+   "url": "https://www.instagram.com/stories/twicetagram/4059031630420617874",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 546,
    "kind": "ig_story",
