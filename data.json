@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-24T03:22:07Z",
+ "syncedAt": "2026-12-24T05:22:07Z",
  "counts": {
-  "updates": 392,
+  "updates": 394,
   "photos": 184,
-  "stories": 5,
+  "stories": 6,
   "schedules": 32
  },
  "sheets": [],
@@ -2871,6 +2871,40 @@
   }
  ],
  "updates": [
+  {
+   "id": 547,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-24T05:00:23.000Z",
+   "createdAt": "2026-12-24T05:24:09.637Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4058982349252662723",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 548,
+   "kind": "ig_post",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T05:00:06.000Z",
+   "createdAt": "2026-12-24T05:24:09.637Z",
+   "mediaType": "video",
+   "likes": 54035,
+   "comments": 565,
+   "title": "Mina Instagram 貼文",
+   "body": "當 Mina 是反派時🐧\n#TWICE #트와이스 #MINA #미나",
+   "url": "https://www.instagram.com/reel/DhUZyqvBfxL/",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 545,
    "kind": "news",
@@ -9699,6 +9733,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 546,
+   "kind": "ig_story",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T05:00:23.000Z",
+   "createdAt": "2026-12-24T05:18:13.671Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 限動",
+   "body": "官方限動轉發自家 Mina Reel「WHEN MINA IS THE VILLAIN🐧」：Mina 黑色長捲髮戴深藍連帽頭巾、穿紅黑白圖案短袖針織上衣，對鏡頭做表情與手勢，畫面文字「POV: You're the villain / But you are TWICE」，配樂 TWICE〈YES or YES〉，來源 Reel DhUZyqvBfxL",
+   "url": "https://www.instagram.com/stories/twicetagram/4058982349252662723",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 537,
    "kind": "ig_story",
