@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-23T19:22:07Z",
+ "syncedAt": "2026-12-23T23:22:07Z",
  "counts": {
-  "updates": 388,
+  "updates": 391,
   "photos": 184,
   "stories": 6,
   "schedules": 32
@@ -2871,6 +2871,59 @@
   }
  ],
  "updates": [
+  {
+   "id": 544,
+   "kind": "news",
+   "members": [
+    "nayeon",
+    "jihyo",
+    "dahyun"
+   ],
+   "publishedAt": "2026-12-23T23:22:12.135Z",
+   "createdAt": "2026-12-23T23:22:40.832Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 2027 年演唱會：會有巡演嗎？（新聞追蹤）",
+   "body": "# TWICE 2027 年演唱會：會有巡演嗎？（新聞追蹤） **TWICE 在 2027 年會有巡演嗎？** 目前還沒有。截至 2026 年 12 月 24 日，我們尚未發現全團巡演的公告。志效 2 月 26 日在智利的行程是個人音樂節演出。本頁將全團演唱會與個人演出及電影上映資訊分開整理。TWICE 2027 年：目前已確認 - **1 月 30–31 日：** 多賢將出席 J.Y. Park 在東京的演唱會。 - **2027 年 2 月 5 日：** 演唱會電影 *TWICE: THIS IS FOR… YOU* 將在電影院及 IMAX 上映。 - **日期待公布：** JYP 已宣布娜璉的首張個人正規專輯，但尚未公布發行",
+   "url": "https://twicetours.com/twice-next-tour/",
+   "accountLabel": "",
+   "sourceLabel": "twicetours.com"
+  },
+  {
+   "id": 543,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-23T21:22:12.568Z",
+   "createdAt": "2026-12-23T21:23:10.480Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 公布倫敦演唱會電影韓國上映日為 Feb. 10，新海報同步曝光",
+   "body": "# TWICE 公布倫敦演唱會電影韓國上映日為 Feb. 10，新海報同步曝光 TWICE 在倫敦體育館舉行的演出將於 Feb. 10, 2027 登上韓國大銀幕，這是在演唱會電影 \"TW ... 國際上映五天後。據 Korea JoongAng Daily 報導，JYP Entertainment 已於 Dec. 22 確認韓國上映日期。新公開的海報中，九位成員在人群前方一字排開，觀眾也一同出現在電影的首波宣傳畫面中。Live Nation 於 Dec. 21 分享這張海報，也讓粉絲在上映前多了一個值得圈起來的日期。預告將於 Jan. 5 公開，門票也將同步開賣",
+   "url": "https://www.kpopstarz.com/articles/323664/20261222/twice-london-concert-film-korean-theaters-2027.htm",
+   "accountLabel": "",
+   "sourceLabel": "www.kpopstarz.com"
+  },
+  {
+   "id": 542,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-23T20:25:44.318Z",
+   "createdAt": "2026-12-23T20:25:56.019Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE 新電影官方海報公開……2027 年 2 月全球上映",
+   "body": "# TWICE 新電影官方海報公開……2027 年 2 月全球上映 全球 K-pop 女團 TWICE 公開了新電影《TWICE: THIS IS FOR... YOU》的首張官方海報，令粉絲的期待感更加高漲。 ... TWICE 宣布，《TWICE: THIS IS FOR... YOU》預計自 2027 年 2 月 5 日起在全球影院上映，並將登上包括 IMAX® 影廳在內的多種銀幕形式。門票預購將於 1 月 5 日開放，官方預告片也將同步公開。 ... 發布時間：** 2026-12-22T06:10:01+09:00",
+   "url": "https://en.fannstar.tf.co.kr/fnnews/read/364730",
+   "accountLabel": "",
+   "sourceLabel": "en.fannstar.tf.co.kr"
+  },
   {
    "id": 541,
    "kind": "news",
