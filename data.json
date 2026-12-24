@@ -1,13 +1,120 @@
 {
- "syncedAt": "2026-12-24T11:22:07Z",
+ "syncedAt": "2026-12-24T13:34:07Z",
  "counts": {
   "updates": 405,
-  "photos": 184,
+  "photos": 191,
   "stories": 9,
   "schedules": 36
  },
  "sheets": [],
  "photos": [
+  {
+   "id": 471,
+   "title": "娜璉 照片",
+   "members": [
+    "nayeon"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T10:56:14.192Z",
+   "createdAt": "2026-12-24T12:30:25.099Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "1YtIffaKRlhqidjt3CRsoqdUX2iHXI3rF",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": 470,
+   "title": "娜璉 照片",
+   "members": [
+    "nayeon"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T10:37:21.700Z",
+   "createdAt": "2026-12-24T11:27:50.105Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "1u-L2hKuohmnLG9V1g-xs3UluNq3DHGwU",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "id": 469,
+   "title": "娜璉 照片",
+   "members": [
+    "nayeon"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T08:58:01.246Z",
+   "createdAt": "2026-12-24T10:30:55.583Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "1R7hq4LUWAkluKyHAN6AhsQiM3jGzIMoD",
+   "w": 1204,
+   "h": 2048
+  },
+  {
+   "id": 468,
+   "title": "Momo、Sana、Mina 照片",
+   "members": [
+    "momo",
+    "sana",
+    "mina"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T09:00:07.941Z",
+   "createdAt": "2026-12-24T10:30:55.489Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "1qoJYFZjWGDmrNd5LR1NttJ7C1QjudJJQ",
+   "w": 960,
+   "h": 1200
+  },
+  {
+   "id": 467,
+   "title": "娜璉 照片",
+   "members": [
+    "nayeon"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T06:40:32.528Z",
+   "createdAt": "2026-12-24T07:30:38.267Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "13f34K8fk6eztfs6dJrMKOTS8P6Rgt7J3",
+   "w": 1200,
+   "h": 1771
+  },
+  {
+   "id": 466,
+   "title": "娜璉 照片",
+   "members": [
+    "nayeon"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T05:39:19.430Z",
+   "createdAt": "2026-12-24T06:30:06.880Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "1eMeQAC5tLmVuTTuWtKKJa2YLR_nwTqJz",
+   "w": 1200,
+   "h": 1800
+  },
+  {
+   "id": 465,
+   "title": "Mina 照片",
+   "members": [
+    "mina"
+   ],
+   "mediaType": "image",
+   "publishedAt": "2026-12-24T05:00:01.135Z",
+   "createdAt": "2026-12-24T05:39:04.366Z",
+   "videoCount": 0,
+   "url": "",
+   "driveId": "1b-jAPeHtdX6rDdRmWAY66L4Joqb8Kh9l",
+   "w": 1152,
+   "h": 2048
+  },
   {
    "id": 461,
    "title": "志效 照片",
