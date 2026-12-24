@@ -1,10 +1,10 @@
 {
- "syncedAt": "2026-12-24T09:22:07Z",
+ "syncedAt": "2026-12-24T10:22:07Z",
  "counts": {
-  "updates": 397,
+  "updates": 403,
   "photos": 184,
-  "stories": 6,
-  "schedules": 32
+  "stories": 8,
+  "schedules": 36
  },
  "sheets": [],
  "photos": [
@@ -2871,6 +2871,117 @@
   }
  ],
  "updates": [
+  {
+   "id": 564,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-24T09:29:13.000Z",
+   "createdAt": "2026-12-24T10:23:50.709Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4059117657096042878",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 559,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-24T09:19:39.000Z",
+   "createdAt": "2026-12-24T09:26:28.415Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/twicetagram/4059112843160022196",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 560,
+   "kind": "ig_post",
+   "members": [
+    "misamo",
+    "mina",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-24T09:05:03.000Z",
+   "createdAt": "2026-12-24T09:26:28.415Z",
+   "mediaType": "image",
+   "likes": 13660,
+   "comments": 75,
+   "title": "Mina、Sana、Momo Instagram 貼文",
+   "body": ".\n⊹ ┈┈┈┈┈┈⊹ ୨୧ ⊹ ┈┈┈┈┈┈⊹\nMISAMO LIVE TOUR 2027\n詳細資訊公布 🎉\n⊹ ┈┈┈┈┈┈⊹ ୨୧ ⊹ ┈┈┈┈┈┈⊹\n即日起\nMISAMO JAPAN OFFICIAL FANCLUB\nPREMIUM PASS 會員限定的最速先行開始受理✨\n《FUKUOKA》\n5/25(二)-26(三)\n福岡海洋展覽館A館\n《AICHI》\n5/29(六)-30(日)\nクロコくん展演廳 (原 日本礙子展演廳)\n《OSAKA》\n6/19(六)-20(日)\n京瓷巨蛋大阪\n《TOKYO》\n6/30(三)-7/1(四)\n東京巨蛋\n🔗詳細資訊請見此處\ntwicejapan.com/feature/misamolivetour2027\n#MISAMO #MISAMO_LIVE_TOUR_2027",
+   "url": "https://www.instagram.com/p/DhUnqVYuTtN/",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 562,
+   "kind": "news",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-24T09:05:03.000Z",
+   "createdAt": "2026-12-24T09:26:32.175Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "MISAMO LIVE TOUR 2027 詳細發表：日本官方 IG 貼文",
+   "body": "TWICE JAPAN OFFICIAL IG 2026-12-24 17:05 台北發布 MISAMO LIVE TOUR 2027 詳細：福岡 5/25–26 Marine Messe 福岡 A 館、愛知 5/29–30 KUROKO-kun Hall、大阪 6/19–20 京瓷巨蛋、東京 6/30–7/1 東京巨蛋。MISAMO JAPAN OFFICIAL FANCLUB PREMIUM PASS 最速先行即日起受理（至 2027-01-05 23:59 JST）。同日 17:00 另有 FC 開幕貼文 https://www.instagram.com/p/DhU1Lglny_k/ 。詳情 https://www.twicejapan.com/feature/misamolivetour2027",
+   "url": "",
+   "accountLabel": "",
+   "sourceLabel": "TWICE JAPAN Instagram"
+  },
+  {
+   "id": 561,
+   "kind": "ig_post",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-24T09:04:36.000Z",
+   "createdAt": "2026-12-24T09:26:28.415Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "TWICE Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4059105266761357720",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 555,
+   "kind": "news",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-24T03:00:00.000Z",
+   "createdAt": "2026-12-24T09:23:35.319Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "『MISAMO JAPAN OFFICIAL FANCLUB』正式開站！LIVE TOUR 也確定舉辦！",
+   "body": "非常感謝大家一直以來對 TWICE 以及 MISAMO 的支持。\n今日，由 TWICE 的日本成員 Mina、Sana、Momo 組成的 3 人小分隊「MISAMO」的官方粉絲俱樂部『MISAMO JAPAN OFFICIAL FANCLUB』正式開站。將於 2027 年舉辦的巡迴演唱會 FC 門票最速先行也於今日開始受理申請！詳情請查看演出特設網站！\nFC 網站將提供 MOVIE、PHOTOLOG 等只有在這裡才能看到的內容！\n《一般價格》\n會費可從『月費方案』以及可省下 1 個月費用的 12 個月一次付清方案『PREMIUM PASS』這 2 種方案中選擇。\n・月費方案\n日本國內：550 日圓（含稅）\n海外：6 USD\n・PREMIUM PASS（12 個月一次付清）\n日本國內：6,050 日圓（含稅）\n海外：66 USD\n※此為比一般價格省下 1 個月費用的 12 個月一次付清方案。\n《優惠的「ONCE W 會員折扣」說明》\n同時加入 TWICE OFFICIAL FANCLUB「ONCE JAPAN」及「ONCE JAPAN MOBILE」的 W 會員，可享比一般會費更優惠的『ONCE W 會員折扣』價格入會。\n※註冊時，請使用您目前作為 W 會員使用的 Plus member ID 辦理手續。\n・月費方案\n日本國內：523 日圓（含稅）\n海外：5 USD\n・PREMIUM PASS（12 個月一次付清）\n日本國內：5,753 日圓（含稅）\n海外：55 USD\n《『MISAMO JAPAN OFFICIAL FANCLUB』PREMIUM PASS 會員限定門票最速先行開始》\n此外，自今日起，將於 2027 年舉辦的巡迴演唱會 FC 門票最速先行開始受理申請。\n最速先行的申請對象為 PREMIUM PASS（12 個月一次付清）方案的會員。\n（請注意，月費方案會員無法申請最速先行。即使不小心以月費方案入會，也無法退款。）\n・受理期間：2026年12月24日(四) 18:00 ～ 2027年1月5日(二) 23:59\n・對象：『MISAMO JAPAN OFFICIAL FANCLUB』的 PREMIUM PASS 方案會員\n▼加入『MISAMO JAPAN OFFICIAL FANCLUB』請由此處\n▼演出詳情請見此處\nBACK\nJOIN\nLOGIN\nSUPPORT\n隱私政策\n會員規約\n依特定商業交易法之標示",
+   "url": "https://oncejapan.com/news/detail/2089",
+   "accountLabel": "",
+   "sourceLabel": "ONCE JAPAN"
+  },
   {
    "id": 552,
    "kind": "ig_post",
@@ -9785,6 +9896,66 @@
  ],
  "stories": [
   {
+   "id": 563,
+   "kind": "ig_story",
+   "members": [
+    "misamo",
+    "mina",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-24T09:29:13.000Z",
+   "createdAt": "2026-12-24T09:39:09.566Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina、Sana、Momo Instagram 限動",
+   "body": "日本官方限動：MISAMO LIVE TOUR 2027 海報（福岡 05.25–26、愛知 05.29–30、大阪 06.19–20、東京巨蛋 06.30–07.01）",
+   "url": "https://www.instagram.com/stories/jypetwice_japan/4059117657096042878",
+   "accountLabel": "TWICE JAPAN OFFICIAL",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 558,
+   "kind": "ig_story",
+   "members": [
+    "misamo",
+    "mina",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-24T09:19:39.000Z",
+   "createdAt": "2026-12-24T09:25:29.534Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina、Sana、Momo Instagram 限動",
+   "body": "官方轉發 TWICE JAPAN：MISAMO LIVE TOUR 2027 海報（福岡 05.25–26、愛知 05.29–30、大阪 06.19–20、東京巨蛋 06.30–07.01）",
+   "url": "https://www.instagram.com/stories/twicetagram/4059112843160022196",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 557,
+   "kind": "ig_story",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "publishedAt": "2026-12-24T09:19:30.000Z",
+   "createdAt": "2026-12-24T09:25:29.534Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Momo、Sana、Mina Instagram 限動",
+   "body": "官方轉發 TWICE JAPAN MISAMO 貼文 DhU1Lglny_k：MISAMO JAPAN OFFICIAL FANCLUB 開幕，Sana、Mina、Momo 酒紅色宣傳照",
+   "url": "https://www.instagram.com/stories/twicetagram/4059112768744536732",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 554,
    "kind": "ig_story",
    "members": [
@@ -9874,23 +10045,6 @@
    "body": "志效轉發自己新貼文：去參加定延電影《新兵》出道試映會，與定延貼臉擁抱合照，祝賀定延演員出道，請大家多多觀看《新兵》",
    "url": "https://www.instagram.com/stories/_zyozyo/4058459602507757232",
    "accountLabel": "",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 536,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-23T10:11:39.000Z",
-   "createdAt": "2026-12-23T10:29:01.170Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "官方限動轉發 W Korea Reel：Sana 與 Alo Winter Atelier Collection 假日 fashion film（來源 Reel DhSXQHHBVSa）",
-   "url": "https://www.instagram.com/stories/twicetagram/4058414243761533514",
-   "accountLabel": "TWICE",
    "sourceLabel": "Instagram 限動"
   }
  ],
@@ -10300,6 +10454,70 @@
    "location": "日本埼玉 Belluna Dome",
    "members": [
     "nayeon"
+   ],
+   "category": "concert",
+   "sourceLabel": "",
+   "sourceUrl": ""
+  },
+  {
+   "title": "MISAMO LIVE TOUR 2027 福岡",
+   "desc": "5/25 19:00、5/26 18:00 開演（日本時間）。票價 ¥15,500。MISAMO FC PREMIUM PASS 最速先行 2026-12-24 18:00–2027-01-05 23:59 JST。",
+   "startsAt": "2027-05-25T10:00:00.000Z",
+   "endsAt": "2027-05-26T04:00:00.000Z",
+   "location": "Marine Messe Fukuoka Hall A",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "category": "concert",
+   "sourceLabel": "",
+   "sourceUrl": ""
+  },
+  {
+   "title": "MISAMO LIVE TOUR 2027 愛知",
+   "desc": "5/29 18:00、5/30 16:30 開演（日本時間）。票價 ¥15,500。",
+   "startsAt": "2027-05-29T09:00:00.000Z",
+   "endsAt": "2027-05-30T04:00:00.000Z",
+   "location": "KUROKO-kun Hall（舊日本ガイシホール）",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "category": "concert",
+   "sourceLabel": "",
+   "sourceUrl": ""
+  },
+  {
+   "title": "MISAMO LIVE TOUR 2027 大阪京瓷巨蛋",
+   "desc": "6/19 17:30、6/20 16:30 開演（日本時間）。票價 ¥15,500，升級票 +¥10,000（僅大阪/東京巨蛋）。",
+   "startsAt": "2027-06-19T08:30:00.000Z",
+   "endsAt": "2027-06-20T04:00:00.000Z",
+   "location": "京セラドーム大阪",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
+   ],
+   "category": "concert",
+   "sourceLabel": "",
+   "sourceUrl": ""
+  },
+  {
+   "title": "MISAMO LIVE TOUR 2027 東京巨蛋",
+   "desc": "6/30、7/1 皆 18:00 開演（日本時間）。票價 ¥15,500，升級票 +¥10,000（僅大阪/東京巨蛋）。",
+   "startsAt": "2027-06-30T09:00:00.000Z",
+   "endsAt": "2027-07-01T04:00:00.000Z",
+   "location": "東京ドーム",
+   "members": [
+    "momo",
+    "sana",
+    "mina",
+    "misamo"
    ],
    "category": "concert",
    "sourceLabel": "",
