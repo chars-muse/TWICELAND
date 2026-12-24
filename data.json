@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-24T01:22:07Z",
+ "syncedAt": "2026-12-24T03:22:07Z",
  "counts": {
-  "updates": 391,
+  "updates": 392,
   "photos": 184,
   "stories": 5,
   "schedules": 32
@@ -2871,6 +2871,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 545,
+   "kind": "news",
+   "members": [
+    "twice"
+   ],
+   "publishedAt": "2026-12-24T02:22:13.069Z",
+   "createdAt": "2026-12-24T02:23:01.404Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "出道十一年的 TWICE：81 場演出、一部倫敦演唱會電影，以及三位成員自立門戶的那一年",
+   "body": "K-Artist 百科 · №020 — TWICE (트와이스) ... 西雅圖，2026 年 1 月 14 日——TWICE 正在進行 THIS IS FOR 北美站巡演，這是她們出道十一年來規模最大的第六次世界巡迴演唱會：在 44 座城市舉辦 81 場演出。在接下來的一年裡，三位成員離開 JYP Entertainment，創立了自己的公司，而這次巡演的倫敦場也成為了一部演唱會電影。 ... ## 開始之前 12 月 22 日星期二，JYP Entertainment 確認了一個 ONCE 自秋天以來一直等待的日期：*TWICE: THIS IS FOR… YOU*，這部於 6 月在倫敦 O2 Arena 連續兩晚拍攝的演唱會電影，將於 i",
+   "url": "",
+   "accountLabel": "",
+   "sourceLabel": "Medium"
+  },
   {
    "id": 544,
    "kind": "news",
@@ -9607,7 +9624,7 @@
    "likes": 0,
    "comments": 0,
    "title": "娜璉 Instagram 貼文",
-   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
+   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty  #BABY_ANGEL\n#SpotifyListeningParty Spotify 韓國",
    "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4030233492146744419",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
