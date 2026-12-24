@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-24T00:22:07Z",
+ "syncedAt": "2026-12-24T01:22:07Z",
  "counts": {
   "updates": 391,
   "photos": 184,
-  "stories": 6,
+  "stories": 5,
   "schedules": 32
  },
  "sheets": [],
@@ -9567,7 +9567,7 @@
    "members": [
     "nayeon"
    ],
-   "publishedAt": "2026-11-17T13:00:04.000Z",
+   "publishedAt": "2026-11-17T13:04:01.000Z",
    "createdAt": "2026-12-23T05:25:48.980Z",
    "mediaType": "video",
    "likes": 0,
@@ -9607,7 +9607,7 @@
    "likes": 0,
    "comments": 0,
    "title": "娜璉 Instagram 貼文",
-   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty  #BABY_ANGEL\n#SpotifyListeningParty Spotify 韓國",
+   "body": "#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
    "url": "https://www.instagram.com/stories/highlights/18200350399381587/?story_media_id=4030233492146744419",
    "accountLabel": "TWICE",
    "sourceLabel": "Instagram"
@@ -9770,23 +9770,6 @@
    "body": "官方限動宣傳 Momo 與 Sana 前世體驗 YouTube 影片「我從沒看過這麼好笑的前世體驗 | Momo & Sana 的前世體驗🔮」，兩人閉眼躺在椅子上，附 YouTube 連結貼紙",
    "url": "https://www.instagram.com/stories/twicetagram/4058349276970565212",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 512,
-   "kind": "ig_story",
-   "members": [
-    "sana"
-   ],
-   "publishedAt": "2026-12-23T00:55:23.000Z",
-   "createdAt": "2026-12-23T01:10:10.861Z",
-   "mediaType": "video",
-   "likes": 0,
-   "comments": 0,
-   "title": "Sana Instagram 限動",
-   "body": "Sana 轉發自己新貼文「💐💐💐」：白色長袖上衣、背黑色包包，在街邊回頭看鏡頭（影片限動）",
-   "url": "https://www.instagram.com/stories/m.by__sana/4058134265014379705",
-   "accountLabel": "Sana",
    "sourceLabel": "Instagram 限動"
   }
  ],
