@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-24T05:22:07Z",
+ "syncedAt": "2026-12-24T06:22:07Z",
  "counts": {
-  "updates": 394,
+  "updates": 395,
   "photos": 184,
   "stories": 6,
   "schedules": 32
@@ -2871,6 +2871,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 549,
+   "kind": "news",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T05:36:00.000Z",
+   "createdAt": "2026-12-24T06:25:25.911Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 SBS 歌謠大戰紅毯：香檳色露肩禮服登場（OSEN 照片）",
+   "body": "娜璉 2026-12-24 下午出席在京畿道高陽 KINTEX 第一展覽館舉行的「2026 SBS 歌謠大戰 30 週年紅毯」DAY1，穿香檳色露肩緞面禮服入場並擺姿勢拍照。OSEN 韓媒照片 14:36（韓國時間，台北 13:36）發布。今晚節目 15:30–18:50 台北時間播出（TVBS 42 台＋CATCHPLAY+ 付費線上）。",
+   "url": "https://osen.co.kr/article/G1112927142",
+   "accountLabel": "",
+   "sourceLabel": "OSEN"
+  },
   {
    "id": 547,
    "kind": "ig_post",
