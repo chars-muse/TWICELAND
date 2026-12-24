@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-24T10:22:07Z",
+ "syncedAt": "2026-12-24T11:22:07Z",
  "counts": {
-  "updates": 403,
+  "updates": 405,
   "photos": 184,
-  "stories": 8,
+  "stories": 9,
   "schedules": 36
  },
  "sheets": [],
@@ -2871,6 +2871,40 @@
   }
  ],
  "updates": [
+  {
+   "id": 566,
+   "kind": "ig_post",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T10:55:56.000Z",
+   "createdAt": "2026-12-24T11:24:01.242Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 貼文",
+   "body": "娜璉(TWICE) - CANDYFLOSS + BABY ANGEL♬\n#TWICE #트와이스 #NAYEON #나연\n#2026SBS가요대전30th #SBS가요대전",
+   "url": "https://www.instagram.com/stories/twicetagram/4059161303712203367",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 567,
+   "kind": "news",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T10:43:51.000Z",
+   "createdAt": "2026-12-24T11:24:04.509Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 SBS 歌謠大戰舞台：CANDYFLOSS＋BABY ANGEL，官方片段上架",
+   "body": "娜璉 2026-12-24 在一山 KINTEX《2026 SBS 歌謠大戰 30th》DAY1 帶來特別組曲舞台，接連演唱〈CANDYFLOSS〉與〈BABY ANGEL〉，紅白毛絨造型配雙馬尾化身聖誕小天使。SBS 官方 YouTube 片段「나연(TWICE) - CANDYFLOSS + BABY ANGEL♬」已上架（約 5 分 06 秒）：https://www.youtube.com/watch?v=w38r6JAdOX8 。TVBS 18:43 台北報導舞台細節。",
+   "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4070200",
+   "accountLabel": "",
+   "sourceLabel": "TVBS／SBS 官方片段"
+  },
   {
    "id": 564,
    "kind": "ig_post",
@@ -9895,6 +9929,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 565,
+   "kind": "ig_story",
+   "members": [
+    "nayeon"
+   ],
+   "publishedAt": "2026-12-24T10:55:56.000Z",
+   "createdAt": "2026-12-24T11:09:31.961Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "娜璉 Instagram 限動",
+   "body": "官方限動宣傳娜璉 2026 SBS 歌謠大戰舞台「CANDYFLOSS + BABY ANGEL」，附 YouTube 連結貼紙。",
+   "url": "https://www.instagram.com/stories/twicetagram/4059161303712203367",
+   "accountLabel": "TWICE",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 563,
    "kind": "ig_story",
