@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-24T14:09:33Z",
+ "syncedAt": "2026-12-24T13:22:07Z",
  "counts": {
-  "updates": 409,
+  "updates": 410,
   "photos": 191,
-  "stories": 12,
+  "stories": 13,
   "schedules": 36
  },
  "sheets": [],
@@ -2978,6 +2978,23 @@
   }
  ],
  "updates": [
+  {
+   "id": 577,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-24T13:05:00.000Z",
+   "createdAt": "2026-12-24T13:24:14.754Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/_zyozyo/4059226266064999192",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 573,
    "kind": "ig_post",
@@ -10104,6 +10121,23 @@
   }
  ],
  "stories": [
+  {
+   "id": 576,
+   "kind": "ig_story",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-24T13:05:00.000Z",
+   "createdAt": "2026-12-24T13:09:20.444Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 限動",
+   "body": "志效轉發 EMITHAUS「Paris vlog - Christian Louboutin 26'」，巴黎時裝活動造型近照，附 YouTube 連結貼紙，標籤 #JIHYO #지효 #Paris #ChristianLouboutin #EMITHAUS #이밋하우스。",
+   "url": "https://www.instagram.com/stories/_zyozyo/4059226266064999192",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
   {
    "id": 571,
    "kind": "ig_story",
