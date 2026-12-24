@@ -1,120 +1,13 @@
 {
- "syncedAt": "2026-12-24T13:34:07Z",
+ "syncedAt": "2026-12-24T12:22:07Z",
  "counts": {
-  "updates": 405,
-  "photos": 191,
-  "stories": 9,
+  "updates": 409,
+  "photos": 184,
+  "stories": 12,
   "schedules": 36
  },
  "sheets": [],
  "photos": [
-  {
-   "id": 471,
-   "title": "娜璉 照片",
-   "members": [
-    "nayeon"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T10:56:14.192Z",
-   "createdAt": "2026-12-24T12:30:25.099Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "1YtIffaKRlhqidjt3CRsoqdUX2iHXI3rF",
-   "w": 1280,
-   "h": 720
-  },
-  {
-   "id": 470,
-   "title": "娜璉 照片",
-   "members": [
-    "nayeon"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T10:37:21.700Z",
-   "createdAt": "2026-12-24T11:27:50.105Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "1u-L2hKuohmnLG9V1g-xs3UluNq3DHGwU",
-   "w": 1080,
-   "h": 1080
-  },
-  {
-   "id": 469,
-   "title": "娜璉 照片",
-   "members": [
-    "nayeon"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T08:58:01.246Z",
-   "createdAt": "2026-12-24T10:30:55.583Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "1R7hq4LUWAkluKyHAN6AhsQiM3jGzIMoD",
-   "w": 1204,
-   "h": 2048
-  },
-  {
-   "id": 468,
-   "title": "Momo、Sana、Mina 照片",
-   "members": [
-    "momo",
-    "sana",
-    "mina"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T09:00:07.941Z",
-   "createdAt": "2026-12-24T10:30:55.489Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "1qoJYFZjWGDmrNd5LR1NttJ7C1QjudJJQ",
-   "w": 960,
-   "h": 1200
-  },
-  {
-   "id": 467,
-   "title": "娜璉 照片",
-   "members": [
-    "nayeon"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T06:40:32.528Z",
-   "createdAt": "2026-12-24T07:30:38.267Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "13f34K8fk6eztfs6dJrMKOTS8P6Rgt7J3",
-   "w": 1200,
-   "h": 1771
-  },
-  {
-   "id": 466,
-   "title": "娜璉 照片",
-   "members": [
-    "nayeon"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T05:39:19.430Z",
-   "createdAt": "2026-12-24T06:30:06.880Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "1eMeQAC5tLmVuTTuWtKKJa2YLR_nwTqJz",
-   "w": 1200,
-   "h": 1800
-  },
-  {
-   "id": 465,
-   "title": "Mina 照片",
-   "members": [
-    "mina"
-   ],
-   "mediaType": "image",
-   "publishedAt": "2026-12-24T05:00:01.135Z",
-   "createdAt": "2026-12-24T05:39:04.366Z",
-   "videoCount": 0,
-   "url": "",
-   "driveId": "1b-jAPeHtdX6rDdRmWAY66L4Joqb8Kh9l",
-   "w": 1152,
-   "h": 2048
-  },
   {
    "id": 461,
    "title": "志效 照片",
@@ -2978,6 +2871,74 @@
   }
  ],
  "updates": [
+  {
+   "id": 573,
+   "kind": "ig_post",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T12:07:53.000Z",
+   "createdAt": "2026-12-24T12:25:41.128Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4059197512258118747",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 572,
+   "kind": "news",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T12:04:56.000Z",
+   "createdAt": "2026-12-24T12:25:26.344Z",
+   "mediaType": "",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina IG 新貼文：佳節愉快 聖誕造型輪播",
+   "body": "Mina 2026-12-24 20:04 台北在個人 IG 發布輪播貼文「Happy holidays 🎁☃️」，聖誕造型照片。她 20:06 限動轉發自己這則貼文（紅鼻子聖誕造型與薑餅人貼紙，限動 #570）。",
+   "url": "https://www.instagram.com/p/DhVKUeCkl3S/",
+   "accountLabel": "",
+   "sourceLabel": "Mina Instagram"
+  },
+  {
+   "id": 574,
+   "kind": "ig_post",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T12:04:56.000Z",
+   "createdAt": "2026-12-24T12:25:41.128Z",
+   "mediaType": "carousel",
+   "likes": 59258,
+   "comments": 547,
+   "title": "Mina Instagram 貼文",
+   "body": "Happy holidays 🎁☃️",
+   "url": "https://www.instagram.com/p/DhVKUeCkl3S/",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram"
+  },
+  {
+   "id": 575,
+   "kind": "ig_post",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-24T11:59:09.000Z",
+   "createdAt": "2026-12-24T12:25:41.128Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 貼文",
+   "body": "",
+   "url": "https://www.instagram.com/stories/_zyozyo/4059193159064540486",
+   "accountLabel": "",
+   "sourceLabel": "Instagram"
+  },
   {
    "id": 566,
    "kind": "ig_post",
@@ -10037,6 +9998,77 @@
  ],
  "stories": [
   {
+   "id": 571,
+   "kind": "ig_story",
+   "members": [
+    "mina",
+    "misamo",
+    "sana",
+    "momo"
+   ],
+   "publishedAt": "2026-12-24T12:07:53.000Z",
+   "createdAt": "2026-12-24T12:14:24.830Z",
+   "mediaType": "image",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina、Sana、Momo Instagram 限動",
+   "body": "Mina 轉發 TWICE JAPAN 的 MISAMO LIVE TOUR 2027 海報（福岡、愛知、大阪、東京場次）。",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4059197512258118747",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 570,
+   "kind": "ig_story",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T12:06:29.000Z",
+   "createdAt": "2026-12-24T12:14:24.830Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 限動",
+   "body": "Mina 轉發自己新貼文「Happy holidays 🎁☃️」，紅鼻子聖誕造型與薑餅人貼紙。來源貼文：https://www.instagram.com/p/DhVKUeCkl3S/",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4059196821447733549",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 569,
+   "kind": "ig_story",
+   "members": [
+    "mina"
+   ],
+   "publishedAt": "2026-12-24T12:05:19.000Z",
+   "createdAt": "2026-12-24T12:14:24.830Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "Mina Instagram 限動",
+   "body": "Mina 轉發 TWICE 官方 Reel「POV: You're the villain But you are TWICE」，紅色聖誕毛衣背影。來源 Reel：https://www.instagram.com/reel/DhUZyqvBfxL/",
+   "url": "https://www.instagram.com/stories/mina_sr_my/4059196226015883212",
+   "accountLabel": "Mina",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
+   "id": 568,
+   "kind": "ig_story",
+   "members": [
+    "jihyo"
+   ],
+   "publishedAt": "2026-12-24T11:59:09.000Z",
+   "createdAt": "2026-12-24T12:14:24.830Z",
+   "mediaType": "video",
+   "likes": 0,
+   "comments": 0,
+   "title": "志效 Instagram 限動",
+   "body": "志效轉發 CHUU 官方帳號 Reel「#JIHYO 님과 만든 Christmas Tree 🎄」，兩人戴聖誕頭飾、畫面中央有聖誕樹特效。來源 Reel：https://www.instagram.com/reel/DhVJ2D6vbR8/",
+   "url": "https://www.instagram.com/stories/_zyozyo/4059193159064540486",
+   "accountLabel": "",
+   "sourceLabel": "Instagram 限動"
+  },
+  {
    "id": 565,
    "kind": "ig_story",
    "members": [
@@ -10185,24 +10217,6 @@
    "body": "官方限動轉發自家 Mina Reel「WHEN MINA IS THE VILLAIN🐧」：Mina 黑色長捲髮戴深藍連帽頭巾、穿紅黑白圖案短袖針織上衣，對鏡頭做表情與手勢，畫面文字「POV: You're the villain / But you are TWICE」，配樂 TWICE〈YES or YES〉，來源 Reel DhUZyqvBfxL",
    "url": "https://www.instagram.com/stories/twicetagram/4058982349252662723",
    "accountLabel": "TWICE",
-   "sourceLabel": "Instagram 限動"
-  },
-  {
-   "id": 537,
-   "kind": "ig_story",
-   "members": [
-    "jihyo",
-    "jeongyeon"
-   ],
-   "publishedAt": "2026-12-23T11:41:47.000Z",
-   "createdAt": "2026-12-23T11:54:11.693Z",
-   "mediaType": "image",
-   "likes": 0,
-   "comments": 0,
-   "title": "志效、定延 Instagram 限動",
-   "body": "志效轉發自己新貼文：去參加定延電影《新兵》出道試映會，與定延貼臉擁抱合照，祝賀定延演員出道，請大家多多觀看《新兵》",
-   "url": "https://www.instagram.com/stories/_zyozyo/4058459602507757232",
-   "accountLabel": "",
    "sourceLabel": "Instagram 限動"
   }
  ],
